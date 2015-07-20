@@ -47,6 +47,8 @@ The relation objects can be terms (as in the examples above) or can be genes as 
 
 ##### Relationships in Chado
 
+The new post-composed term is an `is_a` child of the original term.  eg. "O-phospho-L-threonine [absent_during] mitotic G1 phase" `is_a` "O-phospho-L-threonine".  That relation is stored in the usual Chado way in the `cvterm_relationship` table.
+
 
 ##### GAF output
 
@@ -54,6 +56,6 @@ When exported as GAF that last example would look like this in column 16:
 - "dependent_on(PomBase:SPAC57A10.02),exists_during(GO:0051329)"
 
 
-See also:
+##### See also:
 - http://gmod.827538.n3.nabble.com/Storing-GO-annotation-extensions-in-Chado-td3151946.html#a3222112
 - http://gmod.org/wiki/Chado_CV_Module#Post-coordinating_Terms
