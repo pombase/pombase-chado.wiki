@@ -33,3 +33,18 @@ The expression of an allele is stored as a `feature_relationshipprop` of the `pa
 
 Phenotypes are annotated to genotypes via the `feature_cvterm` table
 
+#### Annotation extensions
+
+See the [GMOD extension docs](http://wiki.geneontology.org/index.php/Annotation_Extension) for an overview.
+
+We store extensions using a post-composed terms in the `cv` "PomBase annotation extension terms".  The new term names have the form "<term name> [<extension relation name>] <extension relation object> ...".  eg. "O-phospho-L-threonine [absent_during] mitotic G1 phase".  There may be multiple extensions:
+- "kinetochore [during] mitotic cell cycle [during] meiotic cell cycle"
+- "cell pole [dependent_on] actin cytoskeleton [occurs_during] mitosis [occurs_during] mitotic interphase"
+
+The relation objects can be terms (as in the examples above) or can be genes as with localizes() here:
+- "medial cortical node [localizes] SPAC57A10.02 [during] G2 phase"
+
+
+See also:
+- http://gmod.827538.n3.nabble.com/Storing-GO-annotation-extensions-in-Chado-td3151946.html#a3222112
+- http://gmod.org/wiki/Chado_CV_Module#Post-coordinating_Terms
