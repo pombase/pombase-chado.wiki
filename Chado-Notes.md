@@ -25,7 +25,7 @@ Allele feature have these possible featureprops:
 
 #### Genotype modelling
 
-Genotypes are stored as features with SO type `genotype`.  `allele` features are `part_of` `genotype` feature via the `feature_relationship` table.
+Genotypes are stored as features with SO type `genotype`.  `allele` features are `part_of` `genotype` feature via the `feature_relationship` table.  Genotypes have uniquenames like "8c6ccb0ae9834279-genotype-7" that aren't meant to displayed.  Some genotype have a `name` that may be useful on gene pages but this needs discussion.
 
 The expression of an allele is stored as a `feature_relationshipprop` of the `part_of` relation.
 
