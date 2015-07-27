@@ -1,5 +1,7 @@
 ### PomBase Chado notes
 
+This page documents PomBase Chado ideas that are extensions or otherwise unique to PomBase.
+
 #### Alleles
 
 Alleles are stored as features with SO type `allele`.
