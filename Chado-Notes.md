@@ -61,3 +61,20 @@ When exported as GAF that last example would look like this in column 16:
 ##### See also:
 - http://gmod.827538.n3.nabble.com/Storing-GO-annotation-extensions-in-Chado-td3151946.html#a3222112
 - http://gmod.org/wiki/Chado_CV_Module#Post-coordinating_Terms
+
+#### Views
+
+`pombase_feature_cvterm_ext_resolved_terms`
+
+Has the columns and rows of the `feature_cvterm` table but with three extra columns:
+   base_cvterm_name
+   base_cvterm_id
+   base_cv_name
+
+If the cvterm_id in a row refers to an annotation extension term (like
+"O-phospho-L-serine [present_during] mitotic M phase") then the
+base_cvterm_id (and friends) will refer to the parent of the term -
+"O-phospho-L-serine" in this case.
+
+If the cvterm_id is a normal term, base_cvterm_id will be the same as
+cvterm_id.
