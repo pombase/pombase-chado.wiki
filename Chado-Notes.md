@@ -31,6 +31,11 @@ Genotypes are stored as features with SO type `genotype`.  `allele` features are
 
 The expression of an allele is stored as a `feature_relationshipprop` of the `part_of` relation.
 
+##### Genotype featureprops
+
+The following featureprops may be stored for a genotype:
+- `genotype_background` the background for the genotype (optional)
+
 #### Genotype/phenotype annotation
 
 Phenotypes are annotated to genotypes via the `feature_cvterm` table
