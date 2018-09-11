@@ -45,16 +45,16 @@ Phenotypes are annotated to genotypes via the `feature_cvterm` table
 See the [GMOD extension docs](http://wiki.geneontology.org/index.php/Annotation_Extension) for an overview.
 
 ##### Cvterm names
-We store extensions using a post-composed terms in the `cv` "PomBase annotation extension terms".  The new term names have the form "<term name> [<extension relation name>] <extension relation object> ...".  eg. "O-phospho-L-threonine [absent_during] mitotic G1 phase".  There may be multiple extensions:
-- "kinetochore [during] mitotic cell cycle [during] meiotic cell cycle"
-- "cell pole [dependent_on] actin cytoskeleton [occurs_during] mitosis [occurs_during] mitotic interphase"
+We store extensions using a post-composed terms in the `cv` "PomBase annotation extension terms".  The new term names have the form "\<term name> \[\<extension relation name>] \<extension relation object> ...".  eg. "O-phospho-L-threonine \[absent_during] mitotic G1 phase".  There may be multiple extensions:
+- "decreased protein kinase activity \[assayed_enzyme] SPCC24B10.07 \[assayed_substrate] SPBC16G5.15c \[has_expressivity] high"
+- "cell pole \[dependent_on] actin cytoskeleton \[occurs_during] mitotic M phase"
 
-The relation objects can be terms (as in the examples above) or can be genes as with localizes() here:
-- "medial cortical node [dependent_on] SPAC57A10.02 [exists_during] mitotic interphase"
+The relation objects can be terms or can be genes as with dependent_on() here:
+- "medial cortical node \[dependent_on] SPAC57A10.02 \[exists_during] mitotic interphase"
 
 ##### Relationships in Chado
 
-The new post-composed term is an `is_a` child of the original term.  eg. "O-phospho-L-threonine [absent_during] mitotic G1 phase" `is_a` "O-phospho-L-threonine".  That relation is stored in the usual Chado way in the `cvterm_relationship` table.
+The new post-composed term is an `is_a` child of the original term.  eg. "O-phospho-L-threonine \[absent_during] mitotic G1 phase" `is_a` "O-phospho-L-threonine".  That relation is stored in the usual Chado way in the `cvterm_relationship` table.
 
 
 ##### GAF output
