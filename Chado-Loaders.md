@@ -17,5 +17,5 @@ eg.
 ```
 cd pombase-chado
 ./script/pombase-import.pl load-pombase-chado.yaml generic-annotation \
-   --organism-taxonid=4896 localhost test-database user pw < generic.tsv)
+   --organism-taxonid=4896 localhost test-database user pw < generic.tsv
 ```
