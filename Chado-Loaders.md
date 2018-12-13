@@ -16,6 +16,6 @@ The wrapper script for the loaders is `pombase-import.pl` which has six main arg
 eg.
 ```
 cd pombase-chado
-./script/pombase-import.pl ../pombase-legacy/load-pombase-chado.yaml generic-annotation \
-   --organism-taxonid=4896 localhost pombase-test-database user pw < generic.tsv)
+./script/pombase-import.pl load-pombase-chado.yaml generic-annotation \
+   --organism-taxonid=4896 localhost test-database user pw < generic.tsv)
 ```
