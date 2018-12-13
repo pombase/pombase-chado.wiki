@@ -13,7 +13,20 @@ The wrapper script for the loaders is `pombase-import.pl` which has six main arg
 
 #### Generic
 
-eg.
+Loader for TSV file containing annotation that is simple enough that it doesn't need its own loader.
+
+The input file has these columns:
+
+ - systematic_id
+ - feature_name (optional)
+ - term_id
+ - evidence_code (optional)
+ - publication_id (optional)
+ - date (optional)
+
+Where "optional" means the column can have blank entries.
+
+Example command line:
 ```
 cd pombase-chado
 ./script/pombase-import.pl load-pombase-chado.yaml generic-annotation \
