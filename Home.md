@@ -3,4 +3,4 @@
 - [[Building and releasing Chado|Building-and-releasing-Chado]]
 - [[Chado notes|Chado-Notes]]
 - [[Chado loaders|Chado-Loaders]]
-- [[Data from external sources|external-sources]]
+- [[Data from external sources|External-sources]]
