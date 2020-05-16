@@ -1,1 +1,0 @@
-- [[SGD genes|sgd-genes]]
