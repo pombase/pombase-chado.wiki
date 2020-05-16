@@ -1,5 +1,17 @@
-- Disease data from Malacards:
+- Disease data from MalaCards:
   - `external_data/disease/malacards_data_for_chado_mondo_ids.tsv`
+  - 5 columns:
+    - MalaCards disease name
+    - MalaCards disease slug
+    - MalaCards displayed disease name
+    - Human gene name
+    - MONDO term ID
 - PomBase curated disease data:
   - `external_data/disease/pombase_disease_associations_mondo_ids.txt`
+  - 6 columns:
+    - systematic ID
+    - gene name (optional)
+    - term ID
+    - reference ID
+    - date in this format: 2020-05-17
 - [[SGD genes|sgd-genes]]
