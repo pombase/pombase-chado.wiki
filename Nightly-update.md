@@ -75,7 +75,7 @@ Runs nightly at 9pm-ish:
    - delete annotations that come from UniProt where there is an identical PomBase annotation
        - `pombase-process.pl` using `go-filter-duplicate-assigner`
    - run the [[GO filtering|GO-filtering]] process
-   - use the PMIDs of annotation to query PubMed for title, authors, abstract etc. and store the results in Chado
+   - use the PMIDs of annotations to query PubMed for title, authors, abstract etc. and store the results in Chado
    - run Chado consistency checks defined in https://github.com/pombase/pombase-legacy/blob/master/load-pombase-chado.yaml under the `check_chado` setting
    - export files from Chado using direct Chado queries, using `pombase-chado/script/pombase-export.pl` with various options
      - GO: formats GAF, GPAD, GPI
@@ -88,4 +88,4 @@ Runs nightly at 9pm-ish:
      - `publications_with_annotations.txt` for use by the PubMed link-out system
      - log file with counts of annotations by CV
   - builds the website and exports more data files
-     - uses the `pombase-chado-json`: https://github.com/pombase/pombase-chado-json/
+     - uses the `pombase-chado-json` executable: https://github.com/pombase/pombase-chado-json/
