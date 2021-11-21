@@ -64,11 +64,16 @@ Runs nightly at 9pm-ish:
    - load extra allele synonyms from `pombe-embl/supporting_files/allele_synonyms.txt`
    - extra allele comments from `pombe-embl/supporting_files/allele_comments.txt`
    - use the mapping file `pombe-embl/chado_load_mappings/ECO_evidence_mapping.txt` to add ECO evidence codes to the annotation in Chado
-   - run `pombase-process.pl` with the `add-missing-allele-names` option to (where possible) add missing allele names using the gene name and allele description
-   - run `pombase-process.pl` with the `update-allele-names` option to update deletion allele names from eg. `SPAC1234c.12delta` to `abcdelta` if SPAC1234c.12 now has a gene name
-   - run `pombase-process.pl` with the `uniprot-ids-to-local` function to change `with` properties containing a UniProt ID to the corresponding pombe ID
-   - run `pombase-process.pl` with the `change-terms` option to fix some GO terms in annotations using the mapping file `pombe-embl/chado_load_mappings/GO_mapping_to_specific_terms.txt`
-   - run `pombase-process.pl`/`go-filter-duplicate-assigner` to delete annotations that come from UniProt where there is an identical PomBase annotation
+   - (where possible) add missing allele names using the gene name and allele description
+       - using `pombase-process.pl` with the `add-missing-allele-names` option
+   - update deletion allele names from eg. `SPAC1234c.12delta` to `abcdelta` if SPAC1234c.12 now has a gene name
+       - using `pombase-process.pl` with the `update-allele-names` option
+   - change `with` properties containing a UniProt ID to the corresponding pombe ID
+       - `pombase-process.pl` with the `uniprot-ids-to-local` function to 
+   - fix some GO terms in annotations using the mapping file `pombe-embl/chado_load_mappings/GO_mapping_to_specific_terms.txt`
+       - `pombase-process.pl` with the `change-terms` option to 
+   - delete annotations that come from UniProt where there is an identical PomBase annotation
+       - `pombase-process.pl`/`go-filter-duplicate-assigner` to 
    - run the [[GO filtering|GO-filtering]] process
    - use the PMIDs of annotation to query PubMed for title, authors, abstract etc. and store the results in Chado
    - run Chado consistency checks defined in https://github.com/pombase/pombase-legacy/blob/master/load-pombase-chado.yaml under the `check_chado` setting
