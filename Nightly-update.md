@@ -2,7 +2,7 @@
 
 ### Data directory
 
-Most data file used by the nightly load is in `/var/pomcur/sources/` on the server.  The nighty load script updates from the sources as it runs.
+Most data files used by the nightly load is in `/var/pomcur/sources/` on the server.  The nighty load script updates from the sources as it runs.
 
 ### Cron job
 
