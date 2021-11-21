@@ -14,4 +14,4 @@
     - term ID
     - reference ID
     - date in this format: 2020-05-17
-- [[SGD genes|sgd-genes]]
+- [[SGD genes|Updating-the-SGD-genes-file]]
