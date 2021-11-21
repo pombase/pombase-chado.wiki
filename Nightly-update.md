@@ -23,4 +23,8 @@ The `nightly_load` script:
    - create PomBase specific materialized views
  - runs `pombase-legacy/etc/load-all.sh` to:
    - create `pombase-build-2021-11-20` using `pombase-chado-base-2021-11-20` as a template
-   - 
+   - load PomBase organisms, properties and references
+   - load human, japonicus and cerevisiae features (mostly genes)
+   - load pombe gene structures, identifies, gene names and legacy (non-GO and non-FYPO) annotation from `*.contig` in the PomBase Subversion repo (`pombe-embl`) using `pombase-legacy/script/load-chado.pl`
+   - load pombe GO annotation from `pombe-embl/supporting_files/legacy_go_annotations_from_contigs.txt` (a GAF file)
+      - these annotations were originally in the `*.contig` files
