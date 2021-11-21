@@ -29,8 +29,8 @@ The `nightly_load` script:
    - load pombe genes that have no location from `pombe-embl/supporting_files/features_without_coordinates.txt`
    - load pombe GO annotation from `pombe-embl/supporting_files/legacy_go_annotations_from_contigs.txt` (a GAF file)
       - these annotations were originally in the `*.contig` files
-   - load BioGRID interactions where with ends of the interactions are pombe genes
-   - load PomBase curated interactions from `pombe-embl/external_data/interactions`
+   - load BioGRID interactions where both interactors are pombe genes
+   - load PomBase curated interactions from `pombe-embl/external_data/interactions` (BioGRID format)
    - load misc. external GO annotations from `pombe-embl/external_data/external-go-data/*` (GAF format)
    - load `http://snapshot.geneontology.org/products/annotations/pombase-prediction.gaf`
    - load GOA pombe annotations (with quite a few filters)
@@ -75,4 +75,5 @@ The `nightly_load` script:
      - protein modifications: TSV
      - `publications_with_annotations.txt` for use by the PubMed link-out system
      - log file with counts of annotations by CV
-  - 
+  - builds the website and exports more data files
+     - uses the `pombase-chado-json`: https://github.com/pombase/pombase-chado-json/
