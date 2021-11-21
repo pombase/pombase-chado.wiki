@@ -1,12 +1,19 @@
 ## Nightly update
 
+### Data directory
+
+Most data file used by the nightly load is in `/var/pomcur/sources/` on the server.  The nighty load script updates from the sources as it runs.
+
 ### Cron job
+
+Runs nightly at 9pm-ish:
 
 ```
 (cd $HOME/git/pombase-legacy; git pull) && $HOME/git/pombase-legacy/etc/nightly_load 
 ```
 
-The `nightly_load` script:
+### The `nightly_load` script
+
  - gets the latest versions of data, code and config from Git (`git pull`)
    - `https://github.com/pombase/pombase-config`
    - `https://github.com/pombase/pombase-chado`
