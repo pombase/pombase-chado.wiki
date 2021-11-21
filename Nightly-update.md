@@ -57,5 +57,22 @@ The `nightly_load` script:
    - load extra allele synonyms from `pombe-embl/supporting_files/allele_synonyms.txt`
    - extra allele comments from `pombe-embl/supporting_files/allele_comments.txt`
    - use the mapping file `pombe-embl/chado_load_mappings/ECO_evidence_mapping.txt` to add ECO evidence codes to the annotation in Chado
-   - run `pombase-process.pl` with the `add-missing-allele-names` to (where possible) add missing allele names using the gene name and allele description
-   - 
+   - run `pombase-process.pl` with the `add-missing-allele-names` option to (where possible) add missing allele names using the gene name and allele description
+   - run `pombase-process.pl` with the `update-allele-names` option to update deletion allele names from eg. `SPAC1234c.12delta` to `abcdelta` if SPAC1234c.12 now has a gene name
+   - run `pombase-process.pl` with the `uniprot-ids-to-local` function to change `with` properties containing a UniProt ID to the corresponding pombe ID
+   - run `pombase-process.pl` with the `change-terms` option to fix some GO terms in annotations using the mapping file `pombe-embl/chado_load_mappings/GO_mapping_to_specific_terms.txt`
+   - run `pombase-process.pl`/`go-filter-duplicate-assigner` to delete annotations that come from UniProt where there is an identical PomBase annotation
+   - run the [[GO filtering|GO-filtering]] process
+   - use the PMIDs of annotation to query PubMed for title, authors, abstract etc. and store the results in Chado
+   - run Chado consistency checks defined in `https://github.com/pombase/pombase-legacy/blob/master/load-pombase-chado.yaml` under the `check_chado` setting
+   - export files from Chado using direct Chado queries, using `pombase-chado/script/pombase-export.pl` with various options
+     - GO: formats GAF, GPAD, GPI
+     - FYPO: in PHAF format
+     - interactions: in BioGRID format
+     - pombe-human, pombe-cereviseae orthologs: TSV format
+     - physical interaction: TSV
+     - GO substrates: TSV
+     - protein modifications: TSV
+     - `publications_with_annotations.txt` for use by the PubMed link-out system
+     - log file with counts of annotations by CV
+  - 
