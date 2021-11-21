@@ -69,11 +69,11 @@ Runs nightly at 9pm-ish:
    - update deletion allele names from eg. `SPAC1234c.12delta` to `abcdelta` if SPAC1234c.12 now has a gene name
        - using `pombase-process.pl` with the `update-allele-names` option
    - change `with` properties containing a UniProt ID to the corresponding pombe ID
-       - `pombase-process.pl` with the `uniprot-ids-to-local` function to 
+       - `pombase-process.pl` with the `uniprot-ids-to-local` function
    - fix some GO terms in annotations using the mapping file `pombe-embl/chado_load_mappings/GO_mapping_to_specific_terms.txt`
-       - `pombase-process.pl` with the `change-terms` option to 
+       - `pombase-process.pl` with the `change-terms` option
    - delete annotations that come from UniProt where there is an identical PomBase annotation
-       - `pombase-process.pl`/`go-filter-duplicate-assigner` to 
+       - `pombase-process.pl` using `go-filter-duplicate-assigner`
    - run the [[GO filtering|GO-filtering]] process
    - use the PMIDs of annotation to query PubMed for title, authors, abstract etc. and store the results in Chado
    - run Chado consistency checks defined in https://github.com/pombase/pombase-legacy/blob/master/load-pombase-chado.yaml under the `check_chado` setting
