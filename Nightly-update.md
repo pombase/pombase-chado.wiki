@@ -32,7 +32,7 @@ The `nightly_load` script:
    - load BioGRID interactions where both interactors are pombe genes
    - load PomBase curated interactions from `pombe-embl/external_data/interactions` (BioGRID format)
    - load misc. external GO annotations from `pombe-embl/external_data/external-go-data/*` (GAF format)
-   - load `http://snapshot.geneontology.org/products/annotations/pombase-prediction.gaf`
+   - load http://snapshot.geneontology.org/products/annotations/pombase-prediction.gaf
    - load GOA pombe annotations (with quite a few filters)
    - load http://snapshot.geneontology.org/annotations/pombase.gaf.gz
    - load pathways from KEGG
@@ -47,9 +47,9 @@ The `nightly_load` script:
      - `pombe-embl/orthologs/conserved_multi.txt`
      - `pombe-embl/orthologs/conserved_one_to_one.txt`
    - japonicus orthologs from
-     - `https://github.com/japonicusdb/japonicus-curation/blob/main/compara_pombe_orthologs.tsv
-     - `https://github.com/japonicusdb/japonicus-curation/blob/main/rhind_pombe_orthologs.tsv`
-     - `https://github.com/japonicusdb/japonicus-curation/blob/main/manual_pombe_orthologs.tsv`
+     - https://github.com/japonicusdb/japonicus-curation/blob/main/compara_pombe_orthologs.tsv
+     - https://github.com/japonicusdb/japonicus-curation/blob/main/rhind_pombe_orthologs.tsv
+     - https://github.com/japonicusdb/japonicus-curation/blob/main/manual_pombe_orthologs.tsv
    - load Malacard disease associations from `pombe-embl/external_data/disease/malacards_data_for_chado_mondo_ids.tsv`
    - load PomBase curation disease associations from `pombe-embl/external_data/disease/pombase_disease_associations_mondo_ids.txt`
    - create automatic reciprocal IPI annotations using `pombase-chado/script/pombase-process.pl` with the `add-reciprocal-ipi-annotations` function
@@ -64,7 +64,7 @@ The `nightly_load` script:
    - run `pombase-process.pl`/`go-filter-duplicate-assigner` to delete annotations that come from UniProt where there is an identical PomBase annotation
    - run the [[GO filtering|GO-filtering]] process
    - use the PMIDs of annotation to query PubMed for title, authors, abstract etc. and store the results in Chado
-   - run Chado consistency checks defined in `https://github.com/pombase/pombase-legacy/blob/master/load-pombase-chado.yaml` under the `check_chado` setting
+   - run Chado consistency checks defined in https://github.com/pombase/pombase-legacy/blob/master/load-pombase-chado.yaml under the `check_chado` setting
    - export files from Chado using direct Chado queries, using `pombase-chado/script/pombase-export.pl` with various options
      - GO: formats GAF, GPAD, GPI
      - FYPO: in PHAF format
