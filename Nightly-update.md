@@ -89,3 +89,10 @@ Runs nightly at 9pm-ish:
      - log file with counts of annotations by CV
   - builds the website and exports more data files
      - uses the `pombase-chado-json` executable: https://github.com/pombase/pombase-chado-json/
+     - reads all of Chado database into memory for fast processing
+     - output is written to: https://curation.pombase.org/dumps/latest_build/web-json/ and https://curation.pombase.org/dumps/latest_build/web-json/misc
+     - it generates:
+       - a large, compressed JSON file with data for every gene, genotype, term and reference pages: https://curation.pombase.org/dumps/latest_build/web-json/api_maps.json.gz
+       - JSON for passing to Solr: https://curation.pombase.org/dumps/latest_build/web-json/solr_data/
+       - all the text files in the `misc` directory: https://curation.pombase.org/dumps/latest_build/misc/
+       - other small JSON files used by the website for the Quick Search, Advanced Search and for slimming
