@@ -91,6 +91,7 @@ All output from the nightly load is initially written to a date-stamped sub-dire
      - `publications_with_annotations.txt` for use by the PubMed link-out system
      - log file with counts of annotations by CV
   - run the `pombase-chado-json` executable to create JSON files for the website and extra export files
+     - lots of configuration from the [main web config file](https://github.com/pombase/pombase-config/blob/master/website/pombase_v2_config.json)
      - https://github.com/pombase/pombase-chado-json/
      - reads all of Chado database into memory for fast processing
      - output is written to: https://curation.pombase.org/dumps/latest_build/web-json/ and https://curation.pombase.org/dumps/latest_build/web-json/misc/
