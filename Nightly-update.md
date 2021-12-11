@@ -14,7 +14,13 @@ Runs nightly at 9pm-ish:
 
 ### Output directory
 
-All output from the nightly load is initially written to a date-stamped sub-directory of `/var/www/pombase/dumps/builds/`, available as https://curation.pombase.org/dumps/builds/.  At the end of a successful run, a symbolic link (`latest_build`) is made to the latest load output directory.  That's available as: https://curation.pombase.org/dumps/latest_build/
+All output from the nightly load is initially written to a date-stamped sub-directory of `/var/www/pombase/dumps/builds/`, available as https://curation.pombase.org/dumps/builds/.  At the end of a successful run, a symbolic link (`latest_build`) is made to the latest load output directory.  That's available as: https://curation.pombase.org/dumps/latest_build/ and https://www.pombase.org/nightly_update/
+
+### Log files
+
+https://curation.pombase.org/dumps/latest_build/logs and https://www.pombase.org/nightly_update/logs
+
+The the [[log file wiki page|LogFiles]] for descriptions of each file.
 
 ### The `nightly_load` script
 
