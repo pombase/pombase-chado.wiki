@@ -1,0 +1,32 @@
+## Location
+
+https://curation.pombase.org/dumps/latest_build/logs/ or https://www.pombase.org/nightly_update/logs/
+
+### Contig files
+
+The gene structures are loaded from EMBL format files in the [[Subversion repository|Subversion-Repository]]:
+
+### Logs files from loading the contig files:
+
+`all_warnings.txt` - the main log file containing all load warnings
+
+Each type of warning is also written to one of these files
+ - `cv_name_mistaches.txt` -
+ - `db_xref_problems.txt` -
+ - `duplicated_sub_qual_problems.txt` -
+ - `evidence_problems.txt` -
+ - `feature_warnings.txt` -
+ - `identifier_problems.txt` -
+ - `mapping_problems.txt` -
+ - `misc_term_warnings.txt` -
+ - `mismatches.txt` -
+ - `missing_products.txt` -
+ - `ortholog_problems.txt` -
+ - `pseudogene_mismatches.txt` -
+ - `qualifier_problems.txt` -
+ - `synonym_match_problems.txt` -
+ - `target_problems.txt` -
+ - `unknown_cv_names.txt` -
+ - `unknown_term_names.txt` -
+ 
+
