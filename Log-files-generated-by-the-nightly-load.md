@@ -19,9 +19,8 @@ Each type of warning is also written to one of these files:
  - `feature_warnings.txt`
     - there is no CDS feature corresponding to the `/systematic_id` in a UTR or intron
     - or a CDS has no `/systematic_id`
- - `identifier_problems.txt` -
- - `mapping_problems.txt` -
- - `misc_term_warnings.txt` -
+ - `mapping_problems.txt` - a term is missing from a mapping file
+ - `misc_term_warnings.txt` - problems with IDs in `/GO` annotation
  - `mismatches.txt` -
  - `missing_products.txt` -
  - `ortholog_problems.txt` -
