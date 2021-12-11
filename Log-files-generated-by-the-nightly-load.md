@@ -10,12 +10,15 @@ The gene structures are loaded from EMBL format files in the [[Subversion reposi
 
 `all_warnings.txt` - the main log file containing all load warnings
 
-Each type of warning is also written to one of these files
- - `cv_name_mismatches.txt` -
- - `db_xref_problems.txt` -
- - `duplicated_sub_qual_problems.txt` -
- - `evidence_problems.txt` -
- - `feature_warnings.txt` -
+Each type of warning is also written to one of these files:
+
+ - `cv_name_mismatches.txt` - the CV name at the start of a term field of an annotation doesn't match the `cv` qualifier.  eg. `term=sequence feature, transmembrane helices; cv=seq_feat`
+ - `db_xref_problems.txt` - a db_xref is missing
+ - `duplicated_sub_qual_problems.txt` - a qualifier is duplicated
+ - `evidence_problems.txt` - missing or unknown evidence code
+ - `feature_warnings.txt`
+    - there is no CDS feature corresponding to the `/systematic_id` in a UTR or intron
+    - or a CDS has no `/systematic_id`
  - `identifier_problems.txt` -
  - `mapping_problems.txt` -
  - `misc_term_warnings.txt` -
