@@ -11,7 +11,7 @@ The gene structures are loaded from EMBL format files in the [[Subversion reposi
 `all_warnings.txt` - the main log file containing all load warnings
 
 Each type of warning is also written to one of these files
- - `cv_name_mistaches.txt` -
+ - `cv_name_mismatches.txt` -
  - `db_xref_problems.txt` -
  - `duplicated_sub_qual_problems.txt` -
  - `evidence_problems.txt` -
