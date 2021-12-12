@@ -29,7 +29,7 @@ Each type of warning is also written to one of these files:
  - problems with IDs in `/GO` annotation
 #### `mismatches.txt`
  - cases where the cv name in the term doesn't match the cv qualifier eg.
-    `/controlled_curation="term=sequence feature, transmembrane helices; cv=seq_feat; date=19700101"
+    `/controlled_curation="term=sequence feature, transmembrane helices; cv=seq_feat; date=19700101"`
 #### `missing_products.txt` -
 #### `ortholog_problems.txt` -
 #### `pseudogene_mismatches.txt` -
