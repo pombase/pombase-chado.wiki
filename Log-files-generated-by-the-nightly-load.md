@@ -179,6 +179,35 @@ sensible number of `is_a` `cvterm_relationship` rows.
 
 Check that we have a sensible number of physical interactions.
 
+
+
+#### `chado_checks.extension_relation_genes_exist`
+
+Check that gene identifiers used in extensions are valid.
+
+#### `chado_checks.go_annotation_count`
+
+Confirm we have a reasonable number of GO annotation.  This check
+exisits mostly to confirm that GO filtering is working.
+
+#### `chado_checks.illegal_with_prefix`
+
+Warn if an identifier in a `with` field has an unknown prefix.
+
+#### `chado_checks.missing_assayed_using`
+
+Check that the extensions on protein binding annotations have two
+`assayed_using` relations.
+
+#### `chado_checks.no_duplicate_orthologs`
+
+Report duplicated orthologs.
+
+#### `chado_checks.no_duplicate_pombe_gene_names`
+
+Check for cases where two genes have the same name.
+
+
 #### `chado_checks.extension_relation_genes_exist`
 
 #### `chado_checks.go_annotation_count`
