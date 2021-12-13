@@ -232,6 +232,7 @@ Report annotations with no evidence.
 Checks column 17 / gene_product_form_id fields for badly formatted PRO IDs.
 
 #### `chado_checks.badly_named_deletion_alleles`
+  * Usually occurs when a community curator has used their own laborotory name destination. Fix by using standard name format and moving the previously curated name to be a synonym. Multiple synonyms are "|" separated.
 
 Deletion alleles that don't end in "delta".
 
