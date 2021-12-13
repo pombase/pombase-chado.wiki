@@ -119,3 +119,59 @@ One file for each PHAF file we load
 
 #### web-json-write
 
+### Chado checks
+
+At the end of the load we run "chado_checks" configured in the `check_chado` section of [main Chado load config file](https://github.com/pombase/pombase-legacy/blob/master/load-pombase-chado.yaml).
+
+Some warnings will appear in the main Chado check log file: `log.2021-12-11-23-30-05.chado_checks`
+but mostly warnings are split into one file per check:
+
+#### `chado_checks.alleles_instance_of_gene`
+
+#### `chado_checks.annotation_count`
+
+#### `chado_checks.annotation_with_no_evidence`
+
+#### `chado_checks.badly_foramtted_pro_ids`
+
+#### `chado_checks.badly_named_deletion_alleles`
+
+#### `chado_checks.canto_annotations`
+
+#### `chado_checks.duplicate_allele_descriptions`
+
+#### `chado_checks.duplicate_go_annotation`
+
+#### `chado_checks.duplicate_pro_ids`
+
+#### `chado_checks.enough_genetic_interactions`
+
+#### `chado_checks.enough_isa_cvterm_rels`
+
+#### `chado_checks.enough_physical_interactions`
+
+#### `chado_checks.extension_relation_genes_exist`
+
+#### `chado_checks.go_annotation_count`
+
+#### `chado_checks.illegal_with_prefix`
+
+#### `chado_checks.missing_assayed_using`
+
+#### `chado_checks.no_duplicate_orthologs`
+
+#### `chado_checks.no_duplicate_pombe_gene_names`
+
+#### `chado_checks.no_population_terms_with_penetrance`
+
+#### `chado_checks.only_ascii_characters_in_feature_name`
+
+#### `chado_checks.pombe_genes`
+
+#### `chado_checks.prop_values_with_missing_terms`
+
+#### `chado_checks.quantitative_annotation_qualifiers`
+
+#### `chado_checks.species_dist_term_name_typos`
+
+#### `chado_checks.unknown_allele_name_synonym_matches`
