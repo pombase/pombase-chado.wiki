@@ -118,7 +118,7 @@ Annotations that use GO terms from: `pombe-embl/supporting_files/GO_terms_exclud
 
 #### `export_warnings`
 
-warnings generated while exporting from Chado to `https://curation.pombase.org/dumps/latest_build/`:
+warnings generated while exporting from Chado to https://curation.pombase.org/dumps/latest_build/:
 
  - the GO pombe GAF file
  - `exports/pombase-go-physical-interactions.tsv.gz`
@@ -133,29 +133,53 @@ warnings generated while exporting from Chado to `https://curation.pombase.org/d
 
 #### `extension_relation_counts`
 
+The number of annotations using extensions grouped by CV.
+
 #### `fix-allele-names`
+
+Message from the process that fixes incomplete allele names.
+
+If name and description are the same and look like a residue change (eg. "A123K" or "K21A,T23A"), add the gene name as a prefix to the allele name: "abc1-A123K" "abc1-K21A,T23A"            
 
 #### `gaf-load-output`
 
+Warnings from loading GAF files from GOA, Panther and others.
+
 #### `go-filter-uniprot-duplicates`
+
+Messages from the process that removes GOA annotations if there is another identical annotation.
 
 #### `go-term-mapping`
 
+Output from applying `pombe-embl/chado_load_mappings/GO_mapping_to_specific_terms.txt`.
+
 #### `kegg-pathway`
+
+Messages from loading the KEGG pathways for pombe.
 
 #### `legacy_go_from_contigs`
 
+Warnings from loading: `pombe-embl/supporting_files/legacy_go_annotations_from_contigs.txt`
+
 #### `malacards_data`
+
+Warnings from loading: `pombe-embl/external_data/disease/malacards_data_for_chado_mondo_ids.tsv`
 
 #### `manual-1-1-orths-output`
 
+Warnings from loading: `pombe-embl/orthologs/conserved_one_to_one.txt`
+
 #### `manual-multi-orths-output`
+
+Warnings from: `pombe-embl/orthologs/conserved_multi.txt`
 
 #### `modification`
 
+Warnings from loading the modification data files from: `pombe-embl/external_data/modification_files/`
+
 #### `phenotypes_from_PMID_..._phaf`
 
-One file for each PHAF file we load
+One file for each PHAF file we load from `pombe-embl/external_data/phaf_files/chado_load/htp_phafs/` and `pombe-embl/external_data/phaf_files/chado_load/ltp_phafs/`
 
 #### `protein_family_term_annotation`
 
