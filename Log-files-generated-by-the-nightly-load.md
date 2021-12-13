@@ -59,15 +59,32 @@ All these log files have a date and time prefix so the file names look like: `lo
 
 #### `add-missing-allele-names`
 
-Output from the process that adds missing allele names, where possible, using the gene name and allele description.  See: https://github.com/pombase/pombase-chado/issues/881
+Output from the process that adds missing allele names, where possible, using the gene name and allele description.
+
+See: https://github.com/pombase/pombase-chado/issues/881
 
 #### `allele-comments`
 
+Warnings from reading allele comments from `pombe-embl/supporting_files/allele_comments.txt`.
+
 #### `allele-synonyms
+
+Warnings from reading allele comments from `pombe-embl/supporting_files/allele_synonyms.txt`.
 
 #### `alleles_of_type_other`
 
+A table of alleles with type "other".
+
 #### `annotation_counts_by_cv`
+
+ - a table of the counts of annotations per CV
+ - three tables annotation counts by evidence code and cv type sorted by
+   - CV name
+   - annotation count
+   - evidence code
+ - a count of all ontology annotationa 
+ - counts of annotation from Canto, by type
+ - total annotations from Canto
 
 #### `biogrid-load-output`
 
