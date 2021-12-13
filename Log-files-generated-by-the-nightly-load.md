@@ -53,3 +53,8 @@ Each type of warning is also written to one of these files:
 #### `unknown_term_names.txt`
  - `term=` has a term name that isn't in Chado
 
+### Log files generated after loading the contig files:
+
+All these log files have a date and time prefix so the file names look like: `log.2021-12-11-23-30-05.biogrid-load-output`
+
+#### 
