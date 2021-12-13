@@ -165,7 +165,6 @@ count, systematic ID, gene name, term name, evidence, PubMed ID, 'with', session
 
 Report PRO IDs used for more than one gene.
 
-
 #### `chado_checks.enough_genetic_interactions`
 
 Check that we have a sensible number of genetic interactions.
@@ -178,8 +177,6 @@ sensible number of `is_a` `cvterm_relationship` rows.
 #### `chado_checks.enough_physical_interactions`
 
 Check that we have a sensible number of physical interactions.
-
-
 
 #### `chado_checks.extension_relation_genes_exist`
 
@@ -225,6 +222,15 @@ Check for relation ranges / annotation properties where the term is missing from
 
 #### `chado_checks.quantitative_annotation_qualifiers`
 
+Report all quantitative expression annotations don't have a count qualifier (like `quant_gene_ex_avg_copies_per_cell`).
+
 #### `chado_checks.species_dist_term_name_typos`
 
+Check that we have the correct number of species distribution terms; too many means there are typos somewhere.
+
 #### `chado_checks.unknown_allele_name_synonym_matches`
+
+Cases where unknown alleles have a name or synonym in common, which should be merged.
+[github_issue](https://github.com/pombase/pombase-chado/issues/890)
+
+
