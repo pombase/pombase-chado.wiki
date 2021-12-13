@@ -94,17 +94,42 @@ We read `BIOGRID-ORGANISM-LATEST.tab2.zip` from: https://downloads.thebiogrid.or
 
 #### `compara-orth-load-output`
 
+Warnings from the Compara ortholog predictions from: `pombe-embl/orthologs/compara_orths.tsv` in SVN.
+
 #### `curation-tool-data-load-output`
+
+Warnings from the Canto curation sessions.
 
 #### `disease_associations`
 
+Warnings from `pombe-embl/external_data/disease/pombase_disease_associations_mondo_ids.txt`.
+
 #### `excluded_fypo_terms`
+
+Annotations that use FYPO terms from: `pombe-embl/mini-ontologies/FYPO_qc_do_not_annotate_subsets.obo`
 
 #### `excluded_fypo_terms_softcheck`
 
+Annotations that use FYPO terms from: `pombe-embl/supporting_files/FYPO_terms_excluded_from_pombase.txt`
+
 #### `excluded_go_terms_softcheck`
 
+Annotations that use GO terms from: `pombe-embl/supporting_files/GO_terms_excluded_from_pombase.txt`
+
 #### `export_warnings`
+
+warnings generated while exporting from Chado to `https://curation.pombase.org/dumps/latest_build/`:
+
+ - the GO pombe GAF file
+ - `exports/pombase-go-physical-interactions.tsv.gz`
+ - `exports/pombase-go-substrates.tsv.gz`
+ - interactions in BioGRID format
+ - ortholog file: `pombase-latest.human-orthologs.txt.gz`
+ - `exports/pombe-human-orthologs-with-systematic-ids.txt.gz`
+ - `exports/pombe-cerevisiae-orthologs-with-systematic-ids.txt.gz`
+ - phenotypes in PHAF format: `pombase-latest.phaf.gz`
+ - `pombase-latest.eco.phaf.gz`  (See https://github.com/pombase/pombase-chado/issues/869)
+ - modifications, with a file name like: `pombase-build-2021-12-10.modifications.gz`
 
 #### `extension_relation_counts`
 
