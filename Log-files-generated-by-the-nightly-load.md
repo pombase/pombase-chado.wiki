@@ -254,6 +254,9 @@ as the name in subsequent publications.
    ** E.g. move 'analogue sensitive' to allele comment and  add the actual amino acid change, i.e cdk9as would become 
 cdk9-T120G OR we need to know if there are multiple as mutants and label them clearly cdk9-as1,cdk9-as2,cdk9-as3 (the first solution is preferred)
 
+NOTE: FOR ALL, REMEMBER TO FIX  IN MULT-ALLELE GENOTYPES TOO (THERE ARE OFTEN MANY, IDEALLY IN THE FUTURE THERE WILL BE A WAY TO FIX ALL ALLELES IN A SESSION SIMULTANEOUSLY)
+
+
 #### `chado_checks.duplicate_go_annotation`
 
 All duplicate GO annotation.  Columns are:                                                                                                                                                                                                                            
