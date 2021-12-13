@@ -207,26 +207,21 @@ Report duplicated orthologs.
 
 Check for cases where two genes have the same name.
 
-
-#### `chado_checks.extension_relation_genes_exist`
-
-#### `chado_checks.go_annotation_count`
-
-#### `chado_checks.illegal_with_prefix`
-
-#### `chado_checks.missing_assayed_using`
-
-#### `chado_checks.no_duplicate_orthologs`
-
-#### `chado_checks.no_duplicate_pombe_gene_names`
-
 #### `chado_checks.no_population_terms_with_penetrance`
+
+No population term should have a `has_penetrance` relation.
 
 #### `chado_checks.only_ascii_characters_in_feature_name`
 
+Report non-ascii characters in feature names.
+
 #### `chado_checks.pombe_genes`
 
+Warn if there not a sensible number of pombe genes.
+
 #### `chado_checks.prop_values_with_missing_terms`
+
+Check for relation ranges / annotation properties where the term is missing from the database, eg. `from(...)` or `column_17(...)`.
 
 #### `chado_checks.quantitative_annotation_qualifiers`
 
