@@ -187,11 +187,23 @@ A table of which gene is annotated with which protein family.
 
 #### `qualifier_counts_by_cv`
 
+Counts of qualifiers grouped by CV name.
+
 #### `qualitative`
+
+Warnings from loading qualitative gene expression files from: `pombe-embl/external_data/qualitative_gene_expression_data/`
 
 #### `quantitative`
 
+Warnings from loading quantitative gene expression files from: `pombe-embl/external_data/Quantitative_gene_expression_data/`
+
 #### `web-json-write`
+
+Warnings and messages from the process (using the `pombase-chado-json` executable) that creates the data files for the website.  See the [[Nightly update page|Nightly-update]] for more detail.
+
+Warns about:
+  - missing introns (no gap or an overlap between two exons)
+  - genes that are viable and inviable simultaneously
 
 ### Chado checks
 
