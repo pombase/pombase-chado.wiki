@@ -329,6 +329,7 @@ Report all quantitative expression annotations don't have a count qualifier (lik
 #### `chado_checks.species_dist_term_name_typos`
 
 Check that we have the correct number of species distribution terms; too many means there are typos somewhere.
+   * All errors are in *.config files
 
 #### `chado_checks.unknown_allele_name_synonym_matches`
 
