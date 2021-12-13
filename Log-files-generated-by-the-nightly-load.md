@@ -57,67 +57,67 @@ Each type of warning is also written to one of these files:
 
 All these log files have a date and time prefix so the file names look like: `log.2021-12-11-23-30-05.biogrid-load-output`
 
-#### add-missing-allele-names
+#### `add-missing-allele-names`
 
-#### allele-comments
+#### `allele-comments`
 
-#### allele-synonyms
+#### `allele-synonyms
 
-#### alleles_of_type_other
+#### `alleles_of_type_other`
 
-#### annotation_counts_by_cv
+#### `annotation_counts_by_cv`
 
-#### biogrid-load-output
+#### `biogrid-load-output`
 
-#### compara-orth-load-output
+#### `compara-orth-load-output`
 
-#### curation-tool-data-load-output
+#### `curation-tool-data-load-output`
 
-#### disease_associations
+#### `disease_associations`
 
-#### excluded_fypo_terms
+#### `excluded_fypo_terms`
 
-#### excluded_fypo_terms_softcheck
+#### `excluded_fypo_terms_softcheck`
 
-#### excluded_go_terms_softcheck
+#### `excluded_go_terms_softcheck`
 
-#### export_warnings
+#### `export_warnings`
 
-#### extension_relation_counts
+#### `extension_relation_counts`
 
-#### fix-allele-names
+#### `fix-allele-names`
 
-#### gaf-load-output
+#### `gaf-load-output`
 
-#### go-filter-uniprot-duplicates
+#### `go-filter-uniprot-duplicates`
 
-#### go-term-mapping
+#### `go-term-mapping`
 
-#### kegg-pathway
+#### `kegg-pathway`
 
-#### legacy_go_from_contigs
+#### `legacy_go_from_contigs`
 
-#### malacards_data
+#### `malacards_data`
 
-#### manual-1-1-orths-output
+#### `manual-1-1-orths-output`
 
-#### manual-multi-orths-output
+#### `manual-multi-orths-output`
 
-#### modification
+#### `modification`
 
-#### phenotypes_from_PMID_..._phaf
+#### `phenotypes_from_PMID_..._phaf`
 
 One file for each PHAF file we load
 
-#### protein_family_term_annotation
+#### `protein_family_term_annotation`
 
-#### qualifier_counts_by_cv
+#### `qualifier_counts_by_cv`
 
-#### qualitative
+#### `qualitative`
 
-#### quantitative
+#### `quantitative`
 
-#### web-json-write
+#### `web-json-write`
 
 ### Chado checks
 
