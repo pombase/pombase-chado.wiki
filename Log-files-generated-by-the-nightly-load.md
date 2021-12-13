@@ -88,6 +88,10 @@ A table of alleles with type "other".
 
 #### `biogrid-load-output`
 
+Warning generating by reading the pombe interactions from BioGRID.
+
+We read `BIOGRID-ORGANISM-LATEST.tab2.zip` from: https://downloads.thebiogrid.org/Download/BioGRID/Latest-Release/
+
 #### `compara-orth-load-output`
 
 #### `curation-tool-data-load-output`
