@@ -183,6 +183,8 @@ One file for each PHAF file we load from `pombe-embl/external_data/phaf_files/ch
 
 #### `protein_family_term_annotation`
 
+A table of which gene is annotated with which protein family.
+
 #### `qualifier_counts_by_cv`
 
 #### `qualitative`
