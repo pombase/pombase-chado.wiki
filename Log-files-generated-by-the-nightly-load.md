@@ -30,8 +30,10 @@ Each type of warning is also written to one of these files:
 #### `mismatches.txt`
  - cases where the cv name in the term doesn't match the cv qualifier eg.
     `/controlled_curation="term=sequence feature, transmembrane helices; cv=seq_feat; date=19700101"`
-#### `missing_products.txt` -
-#### `ortholog_problems.txt` -
+
+#### `ortholog_problems.txt`
+ - warn if a human or cerevisiae gene from an ortholog annotation isn't in Chado
+
 #### `pseudogene_mismatches.txt` -
 #### `qualifier_problems.txt` -
 #### `synonym_match_problems.txt` -
