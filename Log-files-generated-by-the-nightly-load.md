@@ -105,6 +105,10 @@ All these log files have a date and time prefix so the file names look like: `lo
 
 #### modification
 
+#### phenotypes_from_PMID_..._phaf
+
+One file for each PHAF file we load
+
 #### protein_family_term_annotation
 
 #### qualifier_counts_by_cv
