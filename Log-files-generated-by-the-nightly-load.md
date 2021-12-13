@@ -4,7 +4,7 @@ https://curation.pombase.org/dumps/latest_build/logs/ or https://www.pombase.org
 
 ### Contig files
 
-The gene structures are loaded from EMBL format contig files in the [[Subversion repository|Subversion-Repository]]/
+The gene structures are loaded from EMBL format contig files in the [[Subversion repository|Subversion-Repository]]
 
 ### Logs files from loading the contig files:
 
