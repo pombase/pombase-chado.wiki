@@ -128,27 +128,56 @@ but mostly warnings are split into one file per check:
 
 #### `chado_checks.alleles_instance_of_gene`
 
+Check that all alleles are an `instance_of` gene.
+
 #### `chado_checks.annotation_count`
+
+Check that we have enough annotations in Chado.  This is a coarse that
+the count hasn't dropped a lot.
 
 #### `chado_checks.annotation_with_no_evidence`
 
+Report annotations with no evidence.
+
 #### `chado_checks.badly_foramtted_pro_ids`
+
+Checks column 17 / gene_product_form_id fields for badly formatted PRO IDs.
 
 #### `chado_checks.badly_named_deletion_alleles`
 
+Deletion alleles that don't end in "delta".
+
 #### `chado_checks.canto_annotations`
+
+Warns if the number of annotation from Canto drops unexpectedly.
 
 #### `chado_checks.duplicate_allele_descriptions`
 
+Two alleles with the same description and gene have different names.
+
 #### `chado_checks.duplicate_go_annotation`
+
+All duplicate GO annotation.  Columns are:                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                      
+count, systematic ID, gene name, term name, evidence, PubMed ID, 'with', session ID
 
 #### `chado_checks.duplicate_pro_ids`
 
+Report PRO IDs used for more than one gene.
+
+
 #### `chado_checks.enough_genetic_interactions`
+
+Check that we have a sensible number of genetic interactions.
 
 #### `chado_checks.enough_isa_cvterm_rels`
 
+A coarse check that the CVs loaded correctly: warns if there aren't a
+sensible number of `is_a` `cvterm_relationship` rows.
+
 #### `chado_checks.enough_physical_interactions`
+
+Check that we have a sensible number of physical interactions.
 
 #### `chado_checks.extension_relation_genes_exist`
 
