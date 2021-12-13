@@ -32,13 +32,24 @@ Each type of warning is also written to one of these files:
     `/controlled_curation="term=sequence feature, transmembrane helices; cv=seq_feat; date=19700101"`
 
 #### `ortholog_problems.txt`
- - warn if a human or cerevisiae gene from an ortholog annotation isn't in Chado
+ - a human or cerevisiae gene from an ortholog annotation isn't in Chado
+ - the ortholog couldn't be store in Chado, perhaps because of a duplicate
 
-#### `pseudogene_mismatches.txt` -
-#### `qualifier_problems.txt` -
-#### `synonym_match_problems.txt` -
-#### `target_problems.txt` -
-#### `unknown_cv_names.txt` -
-#### `unknown_term_names.txt` -
- 
+#### `pseudogene_mismatches.txt`
+ - feature has `/colour=13` but isn't a pseudogene
+
+#### `qualifier_problems.txt`
+ - general qualifier problems
+
+#### `synonym_match_problems.txt`
+ - more than one term is found by synonym in Chado for a term name in an annotation 
+
+#### `target_problems.txt`
+ - unused?
+
+#### `unknown_cv_names.txt`
+ - `cv=` has a name that isn't in Chado
+
+#### `unknown_term_names.txt`
+ - `term=` has a term name that isn't in Chado
 
