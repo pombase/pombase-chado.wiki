@@ -244,6 +244,16 @@ Warns if the number of annotation from Canto drops unexpectedly.
 
 Two alleles with the same description and gene have different names.
 
+Occurs either:
+   * An unknown allele, that has subsequently been sequenced now has a standard description, and this has been used 
+as the name in subsequent publications. 
+   * * E.g. SPBC119.11c	snm1-1	3f99f4c4c350c480,78374d69fcccdd6e	A342T	pac1-A342T	f5403fffd3ecaf81,c242b94e8f530220 - in these cases standardize on the most informative description/ and or current gene name pac1-A342T
+   * An allele has been entered without the gene name prefix (e.g. just A123E not cdc2-A123E)
+   * An allele has been assigned different names by different laboratories (use first or most prevalent, discuss with community if in doubt). 
+   * A generic description has been used e.g. 'analog sensitive' ' fusion', descrip[tion needs to be explicit if it can apply to multiple allese.  
+   ** E.g. move 'analogue sensitive' to allele comment and  add the actual amino acid change, i.e cdk9as would become 
+cdk9-T120G OR we need to know if there are multiple as mutants and label them clearly cdk9-as1,cdk9-as2,cdk9-as3 (the first solution is preferred)
+
 #### `chado_checks.duplicate_go_annotation`
 
 All duplicate GO annotation.  Columns are:                                                                                                                                                                                                                            
