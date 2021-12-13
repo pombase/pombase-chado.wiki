@@ -21,12 +21,10 @@ Each type of warning is also written to one of these files:
 #### `evidence_problems.txt`
  - missing or unknown evidence code
 #### `feature_warnings.txt`
+Most errors originate from contig files
   - there is no feature corresponding to the `/systematic_id` in a UTR or intron
     * Check all associated features, the rogue identifier might be on an intron or UTR
   - or a CDS has no `/systematic_id`
-
-
-
 #### `mapping_problems.txt`
  - a term is missing from a mapping file
 #### `misc_term_warnings.txt`
