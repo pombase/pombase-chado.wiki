@@ -227,7 +227,7 @@ the count hasn't dropped a lot.
 
 Report annotations with no evidence.
 
-#### `chado_checks.badly_foramtted_pro_ids`
+#### `chado_checks.badly_formatted_pro_ids`
 
 Checks column 17 / gene_product_form_id fields for badly formatted PRO IDs.
 
