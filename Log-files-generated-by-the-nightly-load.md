@@ -217,6 +217,7 @@ but mostly warnings are split into one file per check:
 #### `chado_checks.alleles_instance_of_gene`
 
 Check that all alleles are an `instance_of` gene.
+Internal loading check to make sure the database has the right structure for alleles and genes.
 
 #### `chado_checks.annotation_count`
 
