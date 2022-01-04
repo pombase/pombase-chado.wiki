@@ -43,6 +43,13 @@ Most errors originate from contig files
 #### `qualifier_problems.txt`
  - general qualifier problems
 
+ * Often 'term' is missing from the beginning of the qualifier
+ ** E.g. intron SPAC20G4.09.1:intron:1:   qualifier not in the form "key=value": "misc, confirmed"
+   
+ * The modification terms in the contig files are converted to MOD terms- the mapping file is: pombe-embl/chado_load_mappings/modification_map.txt Check there is an entry in this file
+ ** E.g. mRNA SPAC1834.03c.1: can't find new term for methylated lysine in mapping for PSI-MOD: failed to load qualifier 'term=modification, methylated lysine; residue=K20; db_xref=PB_REF:0000001; evidence=ISS; cv=pt_mod; date=20100311' from SPAC1834.03c.1
+
+
 #### `synonym_match_problems.txt`
  - more than one term is found by synonym in Chado for a term name in an annotation 
 
