@@ -80,6 +80,8 @@ Warnings from reading allele comments from `pombe-embl/supporting_files/allele_c
 
 Warnings from reading allele comments from `pombe-embl/supporting_files/allele_synonyms.txt`.
 
+ * This usually means that the primary name and synonyms have been switched. Either remove from the file, or swap the name /synonym combo
+
 #### `alleles_of_type_other`
 
 A table of alleles with type "other".
