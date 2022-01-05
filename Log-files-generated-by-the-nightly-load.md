@@ -76,9 +76,9 @@ See: https://github.com/pombase/pombase-chado/issues/881
 
 Warnings from reading allele comments from `pombe-embl/supporting_files/allele_comments.txt`.
 
-#### `allele-synonyms
+#### `allele-synonyms-from-supporting-data
 
-Warnings from reading allele comments from `pombe-embl/supporting_files/allele_synonyms.txt`.
+Warnings from reading allele comments from `pombe-embl/supporting_files/allele_synonyms-from-supporting-data.txt`.
 
  * This usually means that the primary name and synonyms have been switched. Either remove from the file, or swap the name /synonym combo
 
