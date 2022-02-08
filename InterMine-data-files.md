@@ -15,12 +15,25 @@ Contains an array of gene details.
  - `product`
  - `feature_type` - one of:
    - mRNA gene
-   - ncRNA gene
    - pseudogene
+   - ncRNA gene
    - rRNA gene
    - snoRNA gene
    - snRNA gene
    - tRNA gene
+ - `location` - the start, end and chromosome of the feature 
+ - `uniprot_identifier`
+ - `taxonid` - always 4896
+ - `transcripts` - an array of transcript details:
+   - `uniquename`
+   - `location`
+   - `cds_location`
+   - `transcript_type`
+   - `protein` - contains:
+     - `uniquename`
+     - `sequence`
+     - protein stats
+
 
 ```json
 [
