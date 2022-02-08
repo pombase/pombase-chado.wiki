@@ -35,6 +35,8 @@ Contains an array of gene details.
      - protein stats
 
 
+### Example
+
 ```json
 [
   {
