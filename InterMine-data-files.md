@@ -26,9 +26,16 @@ Contains an array of gene details.
  - `taxonid` - always 4896
  - `transcripts` - an array of transcript details:
    - `uniquename`
-   - `location`
-   - `cds_location`
-   - `transcript_type`
+   - `location` - start, end, strand and chromosome of the transcript, including UTRs
+   - `cds_location` - location not including UTR, only written for coding genes
+   - `transcript_type` - one of:
+      - mRNA
+      - ncRNA
+      - pseudogenic_transcript
+      - rRNA
+      - snoRNA
+      - snRNA
+      - tRNA
    - `protein` - contains:
      - `uniquename`
      - `sequence`
