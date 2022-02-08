@@ -36,7 +36,7 @@ Contains an array of gene details.
       - snoRNA
       - snRNA
       - tRNA
-   - `protein` - contains:
+   - `protein` - only for coding genes. Contents:
      - `uniquename`
      - `sequence`
      - protein stats
