@@ -1,3 +1,7 @@
-## Files generated from Chado after all data is loaded and processed
+## Files generated from Chado
 
-InterMine
+The files are generated after all data is loaded and processed
+
+### InterMine
+
+[[Files for InterMine/PombeMine|InterMine-data-files]]
