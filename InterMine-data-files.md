@@ -25,7 +25,7 @@ Contains an array of gene details.
  - `uniprot_identifier`
  - `taxonid` - always 4896
  - `transcripts` - an array of transcript details:
-   - `uniquename`
+   - `uniquename` - derived from the uniquename of the gene
    - `location` - start, end, strand and chromosome of the transcript, including UTRs
    - `cds_location` - location not including UTR, only written for coding genes
    - `transcript_type` - one of:
@@ -40,6 +40,16 @@ Contains an array of gene details.
      - `uniquename`
      - `sequence`
      - protein stats
+   - `parts` - an array of:
+     - `uniquename` - derived from the uniquename of the gene
+     - `feature_type` - one of:
+       - cds_intron
+       - exon
+       - five_prime_utr
+       - five_prime_utr_intron
+       - three_prime_utr
+       - three_prime_utr_intron
+     - location - chromosome location of
 
 
 ### Example
