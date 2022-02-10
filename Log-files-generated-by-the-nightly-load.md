@@ -213,12 +213,24 @@ Warnings from loading quantitative gene expression files from: `pombe-embl/exter
 Warnings and messages from the process (using the `pombase-chado-json` executable) that creates the data files for the website.  See the [[Nightly update page|Nightly-update]] for more detail.
 
 Warns about:
-  - missing introns (no gap or an overlap between two exons)
+  - missing introns (either no gap or an overlap between two exons)
   - genes that are viable and inviable simultaneously
+
+### QC queries
+
+These are queries that are run for information or QC purposely.
+
+Current queries:
+
+  - [genotype comments with session IDs](https://github.com/pombase/canto/issues/2511)
+
+The output appears in log files like: `log.2021-12-11-23-30-05.qc_queries`
 
 ### Chado checks
 
 At the end of the load we run "chado_checks" configured in the `check_chado` section of [main Chado load config file](https://github.com/pombase/pombase-legacy/blob/master/load-pombase-chado.yaml).
+
+These are queries that hope will one day produce zero results.  If there are no results the corresponding log file will be empty.
 
 Some warnings will appear in the main Chado check log file: `log.2021-12-11-23-30-05.chado_checks`
 but mostly warnings are split into one file per check:
