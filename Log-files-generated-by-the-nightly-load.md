@@ -218,7 +218,7 @@ Warns about:
 
 ### QC queries
 
-These are queries that are run for information or quality control.  We don't expect to get no output from these queries, in contrast to the [Chado checks](#Chado-checks)
+These are queries that are run for information or quality control.  We expect to get output from these queries, in contrast to the [Chado checks](#Chado-checks).
 
 Current queries:
 
