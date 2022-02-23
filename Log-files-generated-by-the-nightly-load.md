@@ -68,7 +68,7 @@ All these log files have a date and time prefix so the file names look like: `lo
 
 #### `add-missing-allele-names`
 
-Output from the process that adds missing allele names, where possible, using the gene name and allele description.
+Output from the process that adds missing allele names, where possible, using the gene name and allele description.  This process only considers amino_acid_mutation and nucleotide_mutation alleles.
 
 See: https://github.com/pombase/pombase-chado/issues/881
 
