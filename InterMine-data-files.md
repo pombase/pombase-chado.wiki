@@ -49,8 +49,8 @@ Contains an array of gene details.
        - five_prime_utr_intron
        - three_prime_utr
        - three_prime_utr_intron
-     - location - chromosome location of
-
+     - location - chromosome location of this exon/intron/utr
+ - `references` - the references for the annotations, location and orthologs of this gene
 
 ### Example
 
