@@ -76,7 +76,7 @@ See: https://github.com/pombase/pombase-chado/issues/881
 
 Warnings from reading allele comments from `pombe-embl/supporting_files/allele_comments.txt`.
 
-#### `allele-synonyms-from-supporting-data
+#### `allele-synonyms-from-supporting-data`
 
 Warnings from reading allele comments from `pombe-embl/supporting_files/allele_synonyms-from-supporting-data.txt`.
 
