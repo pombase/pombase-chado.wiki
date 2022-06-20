@@ -276,8 +276,27 @@ as the name in subsequent publications.
    ** E.g. move 'analogue sensitive' to allele comment and  add the actual amino acid change, i.e cdk9as would become 
 cdk9-T120G OR we need to know if there are multiple as mutants and label them clearly cdk9-as1,cdk9-as2,cdk9-as3 (the first solution is preferred)
 
-NOTE: FOR ALL, REMEMBER TO FIX  IN MULT-ALLELE GENOTYPES TOO (THERE ARE OFTEN MANY, IDEALLY IN THE FUTURE THERE WILL BE A WAY TO FIX ALL ALLELES IN A SESSION SIMULTANEOUSLY)
+NOTE: FOR ALL, REMEMBER TO FIX  IN MULTI-ALLELE GENOTYPES TOO (THERE ARE OFTEN MANY, IDEALLY IN THE FUTURE THERE WILL BE A WAY TO FIX ALL ALLELES IN A SESSION SIMULTANEOUSLY)
 
+#### `chado_checks.AlleleNotStartingWithGeneName`
+
+Check that all allele names start with a gene name or gene synonym.
+
+#### `chado_checks.DuplicateInteractions`
+
+Check for duplicate interactions.
+
+#### `chado_checks.FeatureCount`
+
+Check that there are enough genes (more than 10000).  This includes all organisms.  If we have less than 10000 something has gone very wrong.
+
+#### `chado_checks.GenotypeBackgrounds`
+
+Check the genotype backgrounds and report anything that shouldn't be there.
+
+#### `chado_checks.PhenotypesNotInCategory`
+
+Check that all phenotype terms have a parent in one of the configured categories.  See `split_by_parents` in the website configuration for fission_yeast_phenotype.  Annotation for terms that aren't a descendant of on of the `split_by_parents` won't be displayed.
 
 #### `chado_checks.duplicate_go_annotation`
 
