@@ -109,7 +109,11 @@ Warnings from the Compara ortholog predictions from: `pombe-embl/orthologs/compa
 
 #### `curation-tool-data-load-output`
 
-Warnings from the Canto curation sessions.
+Warnings from the Canto curation sessions:
+
+##### Extension not allowed for a CV
+
+To add new allowed extensions see the [`extension_restrictions` configuration setting](https://github.com/pombase/pombase-chado/wiki/Nightly-load-configuration#extension_restrictions).
 
 #### `disease_associations`
 
