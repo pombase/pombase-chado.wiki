@@ -302,6 +302,15 @@ Check the genotype backgrounds and report anything that shouldn't be there.
 
 Check that all phenotype terms have a parent in one of the configured categories.  See `split_by_parents` in the website configuration for fission_yeast_phenotype.  Annotation for terms that aren't a descendant of on of the `split_by_parents` won't be displayed.
 
+#### `chado_checks.duplicated_allele_names`
+
+Check for two or more alleles with the same name.  The columns are:
+  - allele name
+  - allele systematic ID
+  - allele type
+  - allele description
+  - canto session(s) - if empty, the allele comes from a PHAF file
+
 #### `chado_checks.duplicate_go_annotation`
 
 All duplicate GO annotation.  Columns are:                                                                                                                                                                                                                            
