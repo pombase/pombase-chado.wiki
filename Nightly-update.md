@@ -107,6 +107,7 @@ The the [[log file wiki page|LogFiles]] for descriptions of each file.
        - a large, compressed JSON file with data for every gene, genotype, term and reference page: https://curation.pombase.org/dumps/latest_build/web-json/api_maps.json.gz
        - JSON for passing to Solr: https://curation.pombase.org/dumps/latest_build/web-json/solr_data/
        - all the text files in the `misc` directory: https://curation.pombase.org/dumps/latest_build/misc/
+           - see [the main config file](https://github.com/pombase/website/wiki/Config-file#file_exports)
        - other small JSON files used by the website for the Quick Search, Advanced Search and for slimming
        - GO GAF, GPAD and GPI files
        - data files for PombeMine - see: [[Files for InterMine/PombeMine|InterMine-data-files]]
