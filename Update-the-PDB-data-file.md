@@ -1,4 +1,5 @@
-The PDB data is loaded each night from `pombe-embl/external_data/protein_structure/systematic_id_to_pdbe_mapping.tsv`
+The PDB data is loaded each night from:
+`pombe-embl/external_data/protein_structure/systematic_id_to_pdbe_mapping.tsv`
 
 This file is used:
   - by the nightly load to populate Chado with PDB IDs which allows the web code to know when to show the PDB structure widget and what PDB IDs area available
