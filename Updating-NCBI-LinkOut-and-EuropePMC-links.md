@@ -36,8 +36,11 @@ NCBI
  - Username: pombase
  - Password: REDACTED - [SEE linkout.txt](/data/pombase/MAH_archive/MAH_task_notes/linkout.txt)
  - PomBase directory: holdings
- - command:
+ - `ftp ftp-private.ncbi.nlm.nih.gov`
+ - FTP command:
    - put holdings.uid
+ - OR:
+   - `curl https://curation.pombase.org/dumps/latest_build/publications_with_annotations.txt | perl -pne 's/^PMID://' > /tmp/holdings.uid`
 
 EuropePMC
  - Server: labslink.ebi.ac.uk
@@ -47,10 +50,14 @@ EuropePMC
      - Note from EuropePMC email: "That folder is hidden. So, if you
        use an FTP client with a graphic user interface, you will need
        to enter the above folder name in the remote path field."
- - commands:
-   - binary
-   - passive
-   - put holdings.uid.gz
+ - `ftp labslink.ebi.ac.uk`
+ - FTP commands:
+   - `binary`
+   - `passive`
+   - `put holdings.uid.gz`
+ - OR:
+   - `curl https://curation.pombase.org/dumps/latest_build/publications_with_annotations.txt | perl -pne 's/^PMID://' | gzip -9v > /tmp/holdings.uid.gz`
+   - `curl -T /tmp/holdings.uid.gz ftp://elinks:PASSWORD_REDACTED@labslink.ebi.ac.uk/DIRECTORY_REDACTED/holdings.uid.gz`
 
 
 #### Additional notes
