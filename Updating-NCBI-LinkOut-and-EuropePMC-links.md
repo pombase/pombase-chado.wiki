@@ -32,11 +32,12 @@ For each site, log in (details below), switch to "our" directory, and
 'put' the updated file. That's it.
 
 NCBI
-Server: ftp-private.ncbi.nlm.nih.gov
-Username: pombase
-Password: REDACTED - [SEE linkout.txt](/data/pombase/MAH_archive/MAH_task_notes/linkout.txt)
-PomBase directory: holdings
-command: put holdings.uid
+ - Server: ftp-private.ncbi.nlm.nih.gov
+ - Username: pombase
+ - Password: REDACTED - [SEE linkout.txt](/data/pombase/MAH_archive/MAH_task_notes/linkout.txt)
+ - PomBase directory: holdings
+ - command:
+   - put holdings.uid
 
 EuropePMC
  - Server: labslink.ebi.ac.uk
