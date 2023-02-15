@@ -41,6 +41,7 @@ NCBI
    - put holdings.uid
  - OR:
    - `curl https://curation.pombase.org/dumps/latest_build/publications_with_annotations.txt | perl -pne 's/^PMID://' > /tmp/holdings.uid`
+   - `curl -T /tmp/holdings.uid ftp://pombase:PASSWORD_REDACTED@ftp-private.ncbi.nlm.nih.gov/holdings/holdings.uid`
 
 EuropePMC
  - Server: labslink.ebi.ac.uk
