@@ -23,8 +23,7 @@ Remove the 'PMID:' prefixes. Name the resulting file
 
 #### Sending the file
 
-The fun thing about this is that both NCBI and EuropePMC use FTP ("how
-quaint"), so you'll have to have an ftp client working.
+Both NCBI and EuropePMC use FTP, so you'll have to have an ftp client working.
 
 For some reason, I have to manually specify binary mode for EuropePMC
 but not for NCBI. Maybe it's because EuropePMC takes gzipped files.
