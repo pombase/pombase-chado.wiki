@@ -49,6 +49,7 @@ EuropePMC
        to enter the above folder name in the remote path field."
  - commands:
    - binary
+   - passive
    - put holdings.uid.gz
 
 
