@@ -7,7 +7,7 @@ This file is used:
   - by the nightly load to populate Chado with PDB IDs which allows the web code to know when to show the PDB structure widget and what PDB IDs area available
   - by the web site processing code ([pombase-chado-json](https://github.com/pombase/pombase-chado-json)) to add the method and resolution to the PDB table on the web pages (see the [pot1 page](https://www.pombase.org/gene/SPAC26H5.06) for an example) 
 
-The data file needs to be updated occasionally (every few months).
+The data file needs to be updated occasionally to get the latest structures.
 
 Steps 
  - use the [PDBe Advanced search](https://www.ebi.ac.uk/pdbe/entry/search/index/?advancedSearch%3Atrue) to search for all PDB entries with genus "Schizosaccharomyces"
