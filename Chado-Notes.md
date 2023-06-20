@@ -83,3 +83,14 @@ base_cvterm_id (and friends) will refer to the parent of the term -
 
 If the cvterm_id is a normal term, base_cvterm_id will be the same as
 cvterm_id.
+
+
+#### Extra phenotype details
+
+See: https://github.com/pombase/pombase-chado/issues/1066 and https://github.com/pombase/pombase-chado/issues/1087
+
+These details are stored as `feature_cvtermprop` values with the following types:
+
+ - allele_variant (eg. "III:g.1837499_1840092del")
+ - annotation_phenotype_score (eg. "fitness_log2(-3.74)" or "normalised_difference(-0.225)")
+ - condition_detail (for temperature and concentration)
