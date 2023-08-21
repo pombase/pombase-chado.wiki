@@ -352,6 +352,10 @@ Warn if an identifier in a `with` field has an unknown prefix.
 Check that the extensions on protein binding annotations have two
 `assayed_using` relations.
 
+#### `chado_checks.modification_on_wrong_residue`
+
+Check for modifications where the residue doesn't make sense for the term.
+
 #### `chado_checks.no_duplicate_orthologs`
 
 Report duplicated orthologs.
