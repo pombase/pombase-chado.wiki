@@ -12,6 +12,8 @@ We have a priority list of evidence codes.  Currently:
     inferred from sequence orthology
     inferred by curator
 
+See: https://github.com/pombase/pombase-chado/blob/f50b065fd1a496d73272c030d58e9f1ad9ada825/lib/PomBase/Chado/GOFilter.pm#L200
+
 Annotations with evidence codes at the bottom are kept in preference to those nearer the top of the list.
 
  - we iterate through the evidence codes above in order then:
