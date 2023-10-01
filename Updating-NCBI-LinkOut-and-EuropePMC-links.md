@@ -1,3 +1,9 @@
+### Nightly load
+
+The link out are now (2023-02-15) updated automatically at [the end of the nightly load](https://github.com/pombase/pombase-legacy/blob/8cbdb0f09a77b1770aaa2aac34f7e2c7884d2189/etc/load-all.sh#L1020-L1027).
+
+### Manual instructions
+
 (From /data/pombase/MAH_archive/MAH_task_notes/linkout.txt)
 
 #### Summary
