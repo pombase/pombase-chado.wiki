@@ -12,7 +12,9 @@ We have a priority list of evidence codes.  Currently:
     inferred from sequence orthology
     inferred by curator
 
-See: https://github.com/pombase/pombase-chado/blob/f50b065fd1a496d73272c030d58e9f1ad9ada825/lib/PomBase/Chado/GOFilter.pm#L200
+As a special case we also [remove IPI without a "with"](https://github.com/pombase/curation/issues/3565#issuecomment-1726819090).
+
+See [GOFilter.pm](https://github.com/pombase/pombase-chado/blob/f50b065fd1a496d73272c030d58e9f1ad9ada825/lib/PomBase/Chado/GOFilter.pm#L200) for the up-to-date list.
 
 Annotations with evidence codes at the bottom are kept in preference to those nearer the top of the list.
 
