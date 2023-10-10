@@ -6,7 +6,7 @@ Most data files used by the nightly load is in `/var/pomcur/sources/` on the ser
 
 ### Cron job
 
-Runs nightly at 9pm-ish:
+Runs nightly at 9pm-ish and finishes around 4pm:
 
 ```
 (cd $HOME/git/pombase-legacy; git pull) && $HOME/git/pombase-legacy/etc/nightly_load 
