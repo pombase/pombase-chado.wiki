@@ -12,6 +12,19 @@ Runs nightly at 9pm-ish:
 (cd $HOME/git/pombase-legacy; git pull) && $HOME/git/pombase-legacy/etc/nightly_load 
 ```
 
+This file is the progress log: `/var/pomcur/logs/nightly_load.log`
+
+If there are no problems with the load the log file will end with something like:
+```
+sucessfully finished building: pombase-build-2023-10-10
+```
+
+To check the end of the log file without loading into the server, run:
+```
+ssh USERNAME@curation.pombase.org 'tail -50 /var/pomcur/logs/nightly_load.log'
+```
+where "USERNAME" oliver1 user name.
+
 ### Output directory
 
 All output from the nightly load is initially written to a date-stamped sub-directory of `/var/www/pombase/dumps/builds/`, available as https://curation.pombase.org/dumps/builds/.  At the end of a successful run, a symbolic link (`latest_build`) is made to the latest load output directory.  That's available as: https://curation.pombase.org/dumps/latest_build/ and https://www.pombase.org/nightly_update/
