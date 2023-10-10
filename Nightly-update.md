@@ -122,6 +122,7 @@ The the [[log file wiki page|Log-files-generated-by-the-nightly-load]] for descr
        - other small JSON files used by the website for the Quick Search, Advanced Search and for slimming
        - GO GAF, GPAD and GPI files
        - data files for PombeMine - see: [[Files for InterMine/PombeMine|InterMine-data-files]]
+       - files for APICURON
   - build a Docker image for the website:
      - the [web config file](https://github.com/pombase/pombase-config/blob/master/website/pombase_v2_config.json)
      - containing the Javascript/Typescript code and the HTML for the site (built using the [Angular framework](https://angular.io/))
