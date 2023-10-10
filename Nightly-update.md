@@ -33,7 +33,7 @@ See also: [[Output data files|Output-data-files]]
 
 https://curation.pombase.org/dumps/latest_build/logs and https://www.pombase.org/nightly_update/logs
 
-The the [[log file wiki page|LogFiles]] for descriptions of each file.
+The the [[log file wiki page|Log-files-generated-by-the-nightly-load]] for descriptions of each file.
 
 ### The `nightly_load` script
 
