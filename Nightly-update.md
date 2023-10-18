@@ -10,6 +10,8 @@ Runs nightly at 9pm-ish and finishes around 5am:
 (cd $HOME/git/pombase-legacy; git pull) && $HOME/git/pombase-legacy/etc/nightly_load 
 ```
 
+([The nightly_load script source](https://github.com/pombase/pombase-legacy/blob/master/etc/nightly_load))
+
 This file is the progress log: `/var/pomcur/logs/nightly_load.log`
 
 If there are no problems with the load the log file will end with something like:
