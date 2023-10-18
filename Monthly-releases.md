@@ -15,3 +15,5 @@ Or:
 ```sh
 DATE=$(cat /var/pomcur/sources/current_pombase_database_date.txt); echo releasing: $DATE; sleep 20; /var/pomcur/scripts/monthly-release $DATE
 ```
+
+The [monthly-release script](https://github.com/pombase/pombase-scripts/blob/main/monthly-release) is under version control in the [pombase-scripts repo](https://github.com/pombase/pombase-scripts/)
