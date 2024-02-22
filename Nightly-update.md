@@ -21,11 +21,11 @@ If there are no problems with the load the log file will end with something like
 sucessfully finished building: pombase-build-2023-10-10
 ```
 
-To check the end of the log file without loading into the server, run:
+To check the end of the log file without logging into the server, run:
 ```
 ssh USERNAME@curation.pombase.org 'tail -50 /var/pomcur/logs/nightly_load.log'
 ```
-where "USERNAME" oliver1 user name.
+where "USERNAME" is your oliver1 user name.
 
 ### Output directory
 
