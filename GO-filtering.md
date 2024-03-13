@@ -16,7 +16,7 @@ inferred from electronic annotation
 
 As a special case we also [remove IPI without a "with"](https://github.com/pombase/curation/issues/3565#issuecomment-1726819090).
 
-See [GOFilter.pm](https://github.com/pombase/pombase-chado/blob/f50b065fd1a496d73272c030d58e9f1ad9ada825/lib/PomBase/Chado/GOFilter.pm#L200) for the up-to-date evidence code priority order.
+See [process function in GOFilter.pm](https://github.com/pombase/pombase-chado/blob/master/lib/PomBase/Chado/GOFilter.pm#L205) for the up-to-date evidence code priority order.
 
 For IEA annotations we have this priority:
 ```
