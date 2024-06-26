@@ -1,3 +1,4 @@
+- [Generating GO-CAM data](../Generating-GO‐CAM-data-files)
 - Disease data from MalaCards:
   - `pombe-embl/external_data/disease/malacards_data_for_chado_mondo_ids.tsv`
   - 5 columns:
