@@ -1,3 +1,5 @@
+### Old system
+
 Create a backup of /var/pomcur/sources/interpro/pombe_domain_results.json
 
 Then, in a temporary directory:
@@ -12,3 +14,27 @@ Then, in a temporary directory:
    (changing `pombase-build-2018-03-20` to the latest database)
  - move pombe_domain_results.json to /var/pomcur/sources/interpro/ on success.
 
+### New system
+
+Follow download instructions here: https://interproscan-docs.readthedocs.io/en/latest/HowToDownload.html
+
+```sh
+tar -pxvzf interproscan-5.70-102.0-*-bit.tar.gz
+cd interproscan-5.70-102.0-*
+python3 setup.py -f interproscan.properties
+```
+
+Get protein data:
+```sh
+curl https://curation.pombase.org/dumps/latest_build/fasta/feature_sequences/peptide.fa.gz | gzip -d > pombe_peptide.fa
+```
+
+Run InterProScan:
+```sh
+PATH=/usr/local/jdk-14.0.1/bin:$PATH nice -19 ./interproscan.sh -i pombe_peptide.fa -f tsv
+```
+
+Run domain processor:
+```
+PATH=/usr/local/tmhmm-2.0c/bin:$PATH /var/pomcur/bin/pombase-domain-process -v interproscan-5.69-101.0 -p pombe_peptide.fa -i pombe_peptide.fa.tsv -o /tmp/domain_out.json
+```
