@@ -40,4 +40,7 @@ Run domain processor:
 PATH=/usr/local/tmhmm-2.0c/bin:$PATH /var/pomcur/bin/pombase-domain-process -v $INTERPROSCAN_VERSION -p pombe_peptide.fa -i pombe_peptide.fa.tsv -o pombe_domain_results.json
 ```
 
-move pombe_domain_results.json to /var/pomcur/sources/interpro/ on success.
+If successful:
+```
+mv pombe_domain_results.json /var/pomcur/sources/interpro/
+```
