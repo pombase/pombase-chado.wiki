@@ -19,8 +19,9 @@ Then, in a temporary directory:
 Follow download instructions here: https://interproscan-docs.readthedocs.io/en/latest/HowToDownload.html
 
 ```sh
-tar -pxvzf interproscan-5.70-102.0-*-bit.tar.gz
-cd interproscan-5.70-102.0-*
+INTERPROSCAN_VERSION=interproscan-5.69-101.0
+tar -pxvzf $INTERPROSCAN_VERSION-bit.tar.gz
+cd $INTERPROSCAN_VERSION
 python3 setup.py -f interproscan.properties
 ```
 
@@ -36,5 +37,7 @@ PATH=/usr/local/jdk-14.0.1/bin:$PATH nice -19 ./interproscan.sh -i pombe_peptide
 
 Run domain processor:
 ```
-PATH=/usr/local/tmhmm-2.0c/bin:$PATH /var/pomcur/bin/pombase-domain-process -v interproscan-5.69-101.0 -p pombe_peptide.fa -i pombe_peptide.fa.tsv -o /tmp/domain_out.json
+PATH=/usr/local/tmhmm-2.0c/bin:$PATH /var/pomcur/bin/pombase-domain-process -v $INTERPROSCAN_VERSION -p pombe_peptide.fa -i pombe_peptide.fa.tsv -o pombe_domain_results.json
 ```
+
+move pombe_domain_results.json to /var/pomcur/sources/interpro/ on success.
