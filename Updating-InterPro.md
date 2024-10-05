@@ -1,4 +1,4 @@
-### Old system
+### Old system: parse `match_complete.xml.gz`
 
 Create a backup of /var/pomcur/sources/interpro/pombe_domain_results.json
 
@@ -14,7 +14,7 @@ Then, in a temporary directory:
    (changing `pombase-build-2018-03-20` to the latest database)
  - move pombe_domain_results.json to /var/pomcur/sources/interpro/ on success.
 
-### New system
+### New system: run `InterProScan` then parse the TSV output
 
 Follow download instructions here: https://interproscan-docs.readthedocs.io/en/latest/HowToDownload.html
 
