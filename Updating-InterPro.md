@@ -27,12 +27,13 @@ python3 setup.py -f interproscan.properties
 
 Get protein data:
 ```sh
-curl https://curation.pombase.org/dumps/latest_build/fasta/feature_sequences/peptide.fa.gz | gzip -d > pombe_peptide.fa
+curl https://curation.pombase.org/dumps/latest_build/fasta/feature_sequences/peptide.fa.gz | gzip -d | perl -pne 's/\*$//' > pombe_peptide.fa
 ```
 
 Run InterProScan:
 ```sh
 PATH=/usr/local/jdk-14.0.1/bin:$PATH nice -19 ./interproscan.sh -i pombe_peptide.fa -f tsv
+#PATH=/usr/local/jdk-14.0.1/bin:$PATH nice -19 ./interproscan.sh -i pombe_peptide.fa -f json
 ```
 
 Run domain processor:
