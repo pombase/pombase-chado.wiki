@@ -1,20 +1,21 @@
-### Old system: parse `match_complete.xml.gz`
-
-Create a backup of /var/pomcur/sources/interpro/pombe_domain_results.json
-
-Then, in a temporary directory:
-
- - download XML with:                               
-    wget -N ftp://ftp.ebi.ac.uk/pub/databases/interpro/current/match_complete.xml.gz
-
- - then run:
-
-   `  PATH=/usr/local/tmhmm-2.0c/bin:$PATH /var/pomcur/bin/pombase-domain-process -p "postgres://kmr44:kmr44@localhost/pombase-build-2018-03-20" -i <(gzip -d < match_complete.xml.gz) -o pombe_domain_results.json`
-    
-   (changing `pombase-build-2018-03-20` to the latest database)
- - move pombe_domain_results.json to /var/pomcur/sources/interpro/ on success.
-
 ### New system: run `InterProScan` then parse the TSV output
+
+#### Quick version:
+
+Follow download instructions here: https://interproscan-docs.readthedocs.io/en/latest/HowToDownload.html
+
+```sh
+INTERPROSCAN_VERSION=interproscan-5.69-101.0
+tar -pxvzf $INTERPROSCAN_VERSION-bit.tar.gz
+cd $INTERPROSCAN_VERSION
+
+~/git/pombase-domain-process/etc/run_and_process_interpro.sh
+```
+
+This produces `$INTERPROSCAN_VERSION/domain_out.json` for copying to `/var/pomcur/sources/interpro/pombe_domain_results.json`.
+
+
+#### Manual version:
 
 Follow download instructions here: https://interproscan-docs.readthedocs.io/en/latest/HowToDownload.html
 
@@ -45,3 +46,19 @@ If successful:
 ```
 mv pombe_domain_results.json /var/pomcur/sources/interpro/
 ```
+
+### Old system: parse `match_complete.xml.gz`
+
+Create a backup of /var/pomcur/sources/interpro/pombe_domain_results.json
+
+Then, in a temporary directory:
+
+ - download XML with:                               
+    wget -N ftp://ftp.ebi.ac.uk/pub/databases/interpro/current/match_complete.xml.gz
+
+ - then run:
+
+   `  PATH=/usr/local/tmhmm-2.0c/bin:$PATH /var/pomcur/bin/pombase-domain-process -p "postgres://kmr44:kmr44@localhost/pombase-build-2018-03-20" -i <(gzip -d < match_complete.xml.gz) -o pombe_domain_results.json`
+    
+   (changing `pombase-build-2018-03-20` to the latest database)
+ - move pombe_domain_results.json to /var/pomcur/sources/interpro/ on success.
