@@ -1,4 +1,4 @@
-### New system: run `InterProScan` then parse the TSV output
+### New system: run `InterProScan` then parse the JOSN output
 
 #### Quick version:
 
@@ -12,7 +12,7 @@ cd $INTERPROSCAN_VERSION
 ~/git/pombase-domain-process/etc/run_and_process_interpro.sh
 ```
 
-This produces `$INTERPROSCAN_VERSION/domain_out.json` for copying to `/var/pomcur/sources/interpro/pombe_domain_results.json`.
+If successful, this produces `$INTERPROSCAN_VERSION/pombe_domain_results.json` for copying to `/var/pomcur/sources/interpro/pombe_domain_results.json`.
 
 
 #### Manual version:
@@ -33,13 +33,12 @@ curl https://curation.pombase.org/dumps/latest_build/fasta/feature_sequences/pep
 
 Run InterProScan:
 ```sh
-PATH=/usr/local/jdk-14.0.1/bin:$PATH nice -19 ./interproscan.sh -i pombe_peptide.fa -f tsv
-#PATH=/usr/local/jdk-14.0.1/bin:$PATH nice -19 ./interproscan.sh -i pombe_peptide.fa -f json
+PATH=/usr/local/jdk-14.0.1/bin:$PATH nice -19 ./interproscan.sh -i pombe_peptide.fa -f json
 ```
 
 Run domain processor:
 ```
-PATH=/usr/local/tmhmm-2.0c/bin:$PATH /var/pomcur/bin/pombase-domain-process -v $INTERPROSCAN_VERSION -p pombe_peptide.fa -i pombe_peptide.fa.tsv -o pombe_domain_results.json
+PATH=/usr/local/tmhmm-2.0c/bin:$PATH /var/pomcur/bin/pombase-domain-process -v $INTERPROSCAN_VERSION -p pombe_peptide.fa -i pombe_peptide.fa.json -o pombe_domain_results.json
 ```
 
 If successful:
