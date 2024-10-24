@@ -1,4 +1,4 @@
-### New system: run `InterProScan` then parse the JOSN output
+### New system: run `InterProScan` then parse the JSON output
 
 #### Quick version:
 
