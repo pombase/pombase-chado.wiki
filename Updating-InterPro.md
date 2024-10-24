@@ -12,8 +12,11 @@ cd $INTERPROSCAN_VERSION
 ~/git/pombase-domain-process/etc/run_and_process_interpro.sh
 ```
 
-If successful, this produces `$INTERPROSCAN_VERSION/pombe_domain_results.json` for copying to `/var/pomcur/sources/interpro/pombe_domain_results.json`.
+If successful, this produces `$INTERPROSCAN_VERSION/pombe_domain_results.json` and `$INTERPROSCAN_VERSION/japonicus_domain_results.json`
 
+```
+cp pombe_domain_results.json /var/pomcur/sources/interpro/
+```
 
 #### Manual version:
 
