@@ -16,9 +16,11 @@ If successful, this produces `$INTERPROSCAN_VERSION/pombe_domain_results.json` a
 
 ```
 cp pombe_domain_results.json /var/pomcur/sources/interpro/
+sudo cp japonicus_domain_results.json /var/pomcur/japonicus_sources/japonicus_domain_results.json
+sudo chown japonicus:japonicus /var/pomcur/japonicus_sources/japonicus_domain_results.json
 ```
 
-#### Manual version:
+#### Alternative: run InterProScan manaully
 
 Follow download instructions here: https://interproscan-docs.readthedocs.io/en/latest/HowToDownload.html
 
