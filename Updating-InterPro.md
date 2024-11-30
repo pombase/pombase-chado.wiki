@@ -9,7 +9,7 @@ INTERPROSCAN_VERSION=interproscan-5.69-101.0
 tar -pxvzf $INTERPROSCAN_VERSION-bit.tar.gz
 cd $INTERPROSCAN_VERSION
 
-~/git/pombase-domain-process/etc/run_and_process_interpro.sh
+nice -19 bash -x ~/git/pombase-domain-process/etc/run_and_process_interpro.sh
 ```
 
 If successful, this produces `$INTERPROSCAN_VERSION/pombe_domain_results.json` and `$INTERPROSCAN_VERSION/japonicus_domain_results.json`
