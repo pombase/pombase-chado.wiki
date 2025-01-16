@@ -392,6 +392,10 @@ Check that we have the correct number of species distribution terms; too many me
 #### `chado_checks.unknown_allele_name_synonym_matches`
 
 Cases where unknown alleles have a name or synonym in common, which should be merged.
-[github_issue](https://github.com/pombase/pombase-chado/issues/890)
+[GitHub issue](https://github.com/pombase/pombase-chado/issues/890)
 
+#### `chado_checks.inconsistent_temperature_conditions`
+
+Check for annotations that have more than one of low, high or standard temperature as a condition.
+[GitHub issue](https://github.com/pombase/canto/issues/460)
 
