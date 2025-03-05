@@ -1,6 +1,6 @@
 ### Releases
 
-Logged-in as `pbuild`:
+Logged-in as the `pbuild` user:
 
 ```sh
 /var/pomcur/scripts/monthly-release 2021-11-03
@@ -13,7 +13,14 @@ Select a date from the file names in the [nightly load directly](https://curatio
 Or:
 
 ```sh
-DATE=$(cat /var/pomcur/sources/current_pombase_database_date.txt); echo releasing: $DATE; sleep 20; /var/pomcur/scripts/monthly-release $DATE
+DATE=$(cat /var/pomcur/sources/current_pombase_database_date.txt)
+echo releasing: $DATE
+sleep 5
+/var/pomcur/scripts/monthly-release $DATE
+(cd ~/git/pombase-scripts/
+ git pull
+ ./make-public-release $DATE ~/git/pombase-scripts/release_readme_files)
 ```
 
 The [monthly-release script](https://github.com/pombase/pombase-scripts/blob/main/monthly-release) is under version control in the [pombase-scripts repo](https://github.com/pombase/pombase-scripts/)
+
