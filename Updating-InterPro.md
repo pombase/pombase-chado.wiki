@@ -6,8 +6,7 @@ Follow download instructions here: https://interproscan-docs.readthedocs.io/en/l
 
 ```sh
 INTERPROSCAN_VERSION=interproscan-5.69-101.0
-tar -pxvzf $INTERPROSCAN_VERSION-64-bit.tar.gz && cd $INTERPROSCAN_VERSION
-
+tar -pxvzf $INTERPROSCAN_VERSION-64-bit.tar.gz && cd $INTERPROSCAN_VERSION &&
 nice -19 bash -x ~/git/pombase-domain-process/etc/run_and_process_interpro.sh
 ```
 
