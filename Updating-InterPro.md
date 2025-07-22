@@ -8,8 +8,9 @@ Follow download instructions here: https://interproscan-docs.readthedocs.io/en/l
 cd /data/pombase/interproscan
 INTERPROSCAN_VERSION=5.75-106.0
 wget https://ftp.ebi.ac.uk/pub/software/unix/iprscan/5/$INTERPROSCAN_VERSION/interproscan-$INTERPROSCAN_VERSION-64-bit.tar.gz
-tar -pxvzf $INTERPROSCAN_VERSION-64-bit.tar.gz && cd $INTERPROSCAN_VERSION &&
-nice -19 bash -x ~/git/pombase-domain-process/etc/run_and_process_interpro.sh
+tar -pxvzf interproscan-$INTERPROSCAN_VERSION-64-bit.tar.gz &&
+  cd interproscan-$INTERPROSCAN_VERSION &&
+  nice -19 bash -x ~/git/pombase-domain-process/etc/run_and_process_interpro.sh
 ```
 
 If successful, this produces `$INTERPROSCAN_VERSION/pombe_domain_results.json` and `$INTERPROSCAN_VERSION/japonicus_domain_results.json`
