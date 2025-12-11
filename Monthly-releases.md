@@ -3,16 +3,6 @@
 Logged-in as the `pbuild` user:
 
 ```sh
-/var/pomcur/scripts/monthly-release 2021-11-03
-```
-
-Replace `2021-11-03` we the release date of a working nightly load from the start of the month, preferably from the 1st.
-
-Select a date from the file names in the [nightly load directly](https://curation.pombase.org/dumps/builds/).
-
-Or:
-
-```sh
 DATE=$(cat /var/pomcur/sources/current_pombase_database_date.txt)
 echo releasing: $DATE
 sleep 5
