@@ -10,7 +10,7 @@ pombase-legacy/etc/query_yeastmine_genes.py > /var/pomcur/sources/sgd_yeastmine_
   cp /var/pomcur/sources/sgd_yeastmine_genes.tsv.new /var/pomcur/sources/sgd_yeastmine_genes.tsv
 ```
 
-#### RNAcentral structures
+### RNAcentral structures
 
 From here: https://rnacentral.org/expert-database/pombase \
 Click on "Browse all PomBase sequences" to get to this list: \
