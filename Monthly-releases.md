@@ -17,6 +17,8 @@ rsync -c --delete-during -avHSP /var/www/pombase/monthly_releases/2026/ babraham
 
 The `monthly-release` and `make-public-release` scripts are in the [pombase-scripts repo](https://github.com/pombase/pombase-scripts/)
 
-Edit: `/etc/httpd/conf.d/333-pombase-latest-release.conf`
-
-Then: `systemctl reload httpd`
+Update latest release redirect:
+```
+vi /etc/httpd/conf.d/333-pombase-latest-release.conf`
+systemctl reload httpd
+```
