@@ -19,7 +19,7 @@
 - PDB data
    - data file: `pombe-embl/external_data/protein_structure/systematic_id_to_pdbe_mapping.tsv`
    - See `pombe-embl/external_data/protein_structure/README.txt` for how to update the data file
-- InterPro
+- [[InterPro|Updating-InterPro]]
   - `/var/pomcur/sources/interpro/pombe_domain_results.json`
   - See: `/var/pomcur/sources/interpro/README`
  
