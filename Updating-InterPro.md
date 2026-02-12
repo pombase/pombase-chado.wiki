@@ -1,4 +1,4 @@
-### New system: run `InterProScan` then parse the JSON output
+### Running `InterProScan` on the server
 
 #### Quick version:
 
