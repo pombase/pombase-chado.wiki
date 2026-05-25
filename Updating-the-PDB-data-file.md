@@ -15,7 +15,7 @@ Steps
  - on the results page, use "Select All" in the "Download" dialog
  - save the results as CSV to: `pombe-embl/external_data/protein_structure/pdbe_all_schizosaccharomyces_entries.csv`
  - in the `pombe-embl/external_data/protein_structure/` directory run:
-   `./process_pdbe_data_file.py ../../ftp_site/pombe/names_and_identifiers/PomBase2UniProt.tsv pdbe_all_schizosaccharomyces_entries.csv > systematic_id_to_pdbe_mapping.tsv`
+   - `./process_pdbe_data_file.py ../../ftp_site/pombe/names_and_identifiers/PomBase2UniProt.tsv pdbe_all_schizosaccharomyces_entries.csv > systematic_id_to_pdbe_mapping.tsv`
  - `svn commit pdbe_all_schizosaccharomyces_entries.csv systematic_id_to_pdbe_mapping.tsv`
 
 
