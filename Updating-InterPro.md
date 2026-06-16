@@ -1,4 +1,21 @@
-### Running `InterProScan` on the server
+### Running InterProScan V6
+
+```
+cd /data/pombase/interproscan6
+INTERPROSCAN_VERSION=6.0.1
+nice -19 bash -x ~/git/pombase-domain-process/etc/run_and_process_interpro.sh $INTERPROSCAN_VERSION
+```
+
+If successful, this produces `pombe_domain_results.json` and `japonicus_domain_results.json`
+
+```
+cp pombe_domain_results.json /var/pomcur/sources/interpro/
+sudo cp japonicus_domain_results.json /var/pomcur/japonicus_sources/japonicus_domain_results.json
+sudo chown japonicus:japonicus /var/pomcur/japonicus_sources/japonicus_domain_results.json
+```
+
+
+### Previous instructions: Running `InterProScan V5` on the server
 
 #### Quick version:
 
