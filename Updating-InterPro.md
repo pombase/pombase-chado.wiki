@@ -3,6 +3,7 @@
 ```
 cd /data/pombase/interproscan6
 INTERPROSCAN_VERSION=6.0.1
+(cd ~/git/pombase-domain-process; git pull)
 nice -19 bash -x ~/git/pombase-domain-process/etc/run_and_process_interpro.sh $INTERPROSCAN_VERSION
 ```
 
