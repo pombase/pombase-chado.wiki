@@ -1,7 +1,20 @@
 ### Running InterProScan V6
 
+```sh
+INTERPROSCAN_DATE=`date --iso-8601`
+mkdir -p /data/pombase/interproscan6/$INTERPROSCAN_DATE
+cd /data/pombase/interproscan6/$INTERPROSCAN_DATE
+INTERPROSCAN_VERSION=6.0.1
+(cd ~/git/pombase-domain-process; git pull)
 ```
-cd /data/pombase/interproscan6
+
+Optional: update `deeptmhmm_pombe_peptide.fa.json` (18 hours):
+```sh
+nextflow run ebi-pf-team/interproscan6 -r $INTERPROSCAN_VERSION -profile docker --datadir data --interpro latest --input pombe_peptide.fa --max-workers 1 -c /data/pombase/interproscan6/licensed.conf --applications deeptmhmm
+
+cp pombe_peptide.fa.json /var/pomcur/sources/interpro/deeptmhmm_pombe_peptide.fa.json
+```
+
 INTERPROSCAN_VERSION=6.0.1
 (cd ~/git/pombase-domain-process; git pull)
 nice -19 bash -x ~/git/pombase-domain-process/etc/run_and_process_interpro.sh $INTERPROSCAN_VERSION
@@ -9,7 +22,7 @@ nice -19 bash -x ~/git/pombase-domain-process/etc/run_and_process_interpro.sh $I
 
 If successful, this produces `pombe_domain_results.json` and `japonicus_domain_results.json`
 
-```
+```sh
 cp pombe_domain_results.json /var/pomcur/sources/interpro/
 sudo cp japonicus_domain_results.json /var/pomcur/japonicus_sources/japonicus_domain_results.json
 sudo chown japonicus:japonicus /var/pomcur/japonicus_sources/japonicus_domain_results.json
