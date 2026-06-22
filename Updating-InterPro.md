@@ -15,6 +15,8 @@ nextflow run ebi-pf-team/interproscan6 -r $INTERPROSCAN_VERSION -profile docker 
 cp pombe_peptide.fa.json /var/pomcur/sources/interpro/deeptmhmm_pombe_peptide.fa.json
 ```
 
+Run InterProScan and process the results:
+```
 INTERPROSCAN_VERSION=6.0.1
 (cd ~/git/pombase-domain-process; git pull)
 nice -19 bash -x ~/git/pombase-domain-process/etc/run_and_process_interpro.sh $INTERPROSCAN_VERSION
