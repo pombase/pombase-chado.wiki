@@ -4,7 +4,7 @@
 INTERPROSCAN_DATE=`date --iso-8601`
 mkdir -p /data/pombase/interproscan6/$INTERPROSCAN_DATE
 cd /data/pombase/interproscan6/$INTERPROSCAN_DATE
-INTERPROSCAN_VERSION=6.0.1
+INTERPROSCAN_VERSION=6.0.2.2
 (cd ~/git/pombase-domain-process; git pull)
 ```
 
