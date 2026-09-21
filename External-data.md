@@ -27,7 +27,7 @@ The filename will be something like `372c0371-ecc2-40ff-9b66-8470b6cf51c3.txt.gz
 curl --compressed https://curation.pombase.org/dumps/latest_build/misc/gene_IDs_names_products.tsv > /tmp/gene_IDs_names_products.tsv
 
 gzip -d < 372c0371-ecc2-40ff-9b66-8470b6cf51c3.txt.gz |
-   pombase-script/format_rnacentral_data.pl /tmp/gene_IDs_names_products.tsv > pombe-embl/supporting_files/rna_genes_with_2d_structure.tsv
+   pombase-scripts/format_rnacentral_data.pl /tmp/gene_IDs_names_products.tsv > pombe-embl/supporting_files/rna_genes_with_2d_structure.tsv
 ```
 
 Then SVN commit `supporting_files/rna_genes_with_2d_structure.tsv`
