@@ -24,10 +24,13 @@ Use menu: Download -> RNAcentral ids
 The filename will be something like `372c0371-ecc2-40ff-9b66-8470b6cf51c3.txt.gz`
 
 ```sh
+cd /tmp/
 curl --compressed https://curation.pombase.org/dumps/latest_build/misc/gene_IDs_names_products.tsv > /tmp/gene_IDs_names_products.tsv
 
 gzip -d < 372c0371-ecc2-40ff-9b66-8470b6cf51c3.txt.gz |
-   pombase-scripts/format_rnacentral_data.pl > pombe-embl/supporting_files/rna_genes_with_2d_structure.tsv
+   pombase-scripts/format_rnacentral_data.pl > /tmp/rna_genes_with_2d_structure.tsv
+
+cp /tmp/rna_genes_with_2d_structure.tsv pombe-embl/supporting_files
 ```
 
 Then SVN commit `supporting_files/rna_genes_with_2d_structure.tsv`
